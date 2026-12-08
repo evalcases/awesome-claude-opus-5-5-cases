@@ -13,7 +13,7 @@ Michaelzsguo used Claude Opus 5.5: A long form sand animation concept for presen
 
 ## Output
 
-[![Opus 5.5: One-Prompt Sand Animation — watch on VibeBench](https://files.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312/x-image-ab0d71ce7973.jpg)](https://www.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312)
+[![Opus 5.5: One-Prompt Sand Animation — watch on VibeBench](https://files.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312/poster-bacdbe46f9e1.jpg)](https://www.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312)
 

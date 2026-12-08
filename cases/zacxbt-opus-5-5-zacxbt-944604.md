@@ -13,7 +13,7 @@ zacxbt used Claude Opus 5.5: A self contained Canvas scene featuring an animated
 
 ## Output
 
-[![Opus 5.5: Pixel Town Vibe Game — watch on VibeBench](https://files.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604/x-image-8afcd7b05877.jpg)](https://www.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604)
+[![Opus 5.5: Pixel Town Vibe Game — watch on VibeBench](https://files.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604/poster-af463d69cbc8.jpg)](https://www.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604)
 

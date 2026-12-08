@@ -13,7 +13,7 @@ moritzkremb used Claude Opus 5.5: A product launch video concept assembled with 
 
 ## Output
 
-[![Opus 5.5: SaaS Product Launch Video — watch on VibeBench](https://files.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494/x-image-3f868c91ce99.jpg)](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
+[![Opus 5.5: SaaS Product Launch Video — watch on VibeBench](https://files.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494/poster-17f477c7ee8f.jpg)](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
 

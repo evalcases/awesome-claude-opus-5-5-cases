@@ -10,7 +10,7 @@
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Voxel |
 | Author | [@ridark_eth](https://x.com/ridark_eth) |
-| Original post | 20k views · 106 likes · 7 reposts · 14 replies (as of 2026-12-07) |
+| Original post | 20k views · 106 likes · 7 reposts · 59 bookmarks · 14 replies (as of 2026-12-08) |
 
 ## Side-by-side output
 

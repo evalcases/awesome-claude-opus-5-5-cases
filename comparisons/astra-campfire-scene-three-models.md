@@ -1,6 +1,6 @@
 # Campfire Scene Across Three Models
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-campfire-scene-three-models
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-campfire-scene-three-models
 
 A forest campfire scene with ferns and lively flames, built for $11.20.
 
@@ -13,9 +13,9 @@ A forest campfire scene with ferns and lively flames, built for $11.20.
 
 ## Side-by-side output
 
-[![Campfire Scene Across Three Models — watch on EvalCases](https://files.evalcases.com/cases/astra-campfire-scene-three-models/video-1-poster-5bcc80ca5064.jpg)](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
+[![Campfire Scene Across Three Models — watch on VibeBench](https://files.evalcases.com/cases/astra-campfire-scene-three-models/video-1-poster-5bcc80ca5064.jpg)](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
 
 ## What the author said
 
@@ -28,6 +28,6 @@ A forest campfire scene with ferns and lively flames, built for $11.20.
 > What do you think? Which one did the best job?
 
 ---
-[Original post](https://x.com/rubenssoto_ai/status/2122879969420566740) by @rubenssoto_ai · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
+[Original post](https://x.com/rubenssoto_ai/status/2122879969420566740) by @rubenssoto_ai · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Café Racer Inspection
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-cafe-racer-inspection
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-cafe-racer-inspection
 
 A café racer motorcycle shown in X-ray, cutaway and exploded views, compared against Opus 5.5 on the same prompt.
 
@@ -13,9 +13,9 @@ A café racer motorcycle shown in X-ray, cutaway and exploded views, compared ag
 
 ## Side-by-side output
 
-[![Café Racer Inspection — watch on EvalCases](https://files.evalcases.com/cases/carbon-cafe-racer-inspection/video-1-poster-b422c6d6cd5f.jpg)](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
+[![Café Racer Inspection — watch on VibeBench](https://files.evalcases.com/cases/carbon-cafe-racer-inspection/video-1-poster-b422c6d6cd5f.jpg)](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
 
 ## What the author said
 
@@ -30,6 +30,6 @@ A café racer motorcycle shown in X-ray, cutaway and exploded views, compared ag
 > Google is cooking
 
 ---
-[Original post](https://x.com/dromexa/status/2115802517942497491) by @dromexa · added to EvalCases on 2026-10-29 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
+[Original post](https://x.com/dromexa/status/2115802517942497491) by @dromexa · added to VibeBench on 2026-10-29 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

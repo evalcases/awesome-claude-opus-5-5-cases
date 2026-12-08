@@ -1,6 +1,6 @@
 # 15-Second Stick-Figure Fight
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/stick-figure-fight-fable-vs-opus
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/stick-figure-fight-fable-vs-opus
 
 A 15-second coded stick-figure fight, posted with a Fable-versus-Opus cost comparison.
 
@@ -30,6 +30,6 @@ A 15-second coded stick-figure fight, posted with a Fable-versus-Opus cost compa
 > Important to phrase that I tested it in Extra High instead of Max, as the preliminary benchmarks pointed that this was the best achieving effort.
 
 ---
-[Original post](https://x.com/DanielZambrini/status/2119893834276507954) by @DanielZambrini · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/stick-figure-fight-fable-vs-opus)
+[Original post](https://x.com/DanielZambrini/status/2119893834276507954) by @DanielZambrini · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/stick-figure-fight-fable-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

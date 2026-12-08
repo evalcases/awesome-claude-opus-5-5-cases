@@ -1,6 +1,6 @@
 # Sailing Ship: GPT-6.2 Sol vs Opus 5.5
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/sailing-ship-sol-vs-opus
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/sailing-ship-sol-vs-opus
 
 GPT-6.2 Sol and Opus 5.5 each build an interactive Three.js sailing ship from the same prompt.
 
@@ -36,6 +36,6 @@ create an interactive sailing ship in three.js, make it detailed as possible:
 > be honest, which one would you pick here?
 
 ---
-[Original post](https://x.com/marcthecreatorr/status/2119503438405136765) by @marcthecreatorr · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/sailing-ship-sol-vs-opus)
+[Original post](https://x.com/marcthecreatorr/status/2119503438405136765) by @marcthecreatorr · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/sailing-ship-sol-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

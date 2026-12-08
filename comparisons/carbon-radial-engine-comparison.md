@@ -1,6 +1,6 @@
 # Nine-Cylinder Radial Engine
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-radial-engine-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-radial-engine-comparison
 
 A cutaway nine-cylinder radial engine animation compared across four models on a shared prompt.
 
@@ -13,9 +13,9 @@ A cutaway nine-cylinder radial engine animation compared across four models on a
 
 ## Side-by-side output
 
-[![Nine-Cylinder Radial Engine — watch on EvalCases](https://files.evalcases.com/cases/carbon-radial-engine-comparison/video-1-poster-141b74a27b2b.jpg)](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
+[![Nine-Cylinder Radial Engine — watch on VibeBench](https://files.evalcases.com/cases/carbon-radial-engine-comparison/video-1-poster-141b74a27b2b.jpg)](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
 
 ## What the author said
 
@@ -36,6 +36,6 @@ A cutaway nine-cylinder radial engine animation compared across four models on a
 > Is Carbon the new king, or does Opus still win on engineering?
 
 ---
-[Original post](https://x.com/olezhavich/status/2116606788241969445) by @olezhavich · added to EvalCases on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
+[Original post](https://x.com/olezhavich/status/2116606788241969445) by @olezhavich · added to VibeBench on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

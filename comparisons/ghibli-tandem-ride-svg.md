@@ -1,6 +1,6 @@
 # Ghibli-Style Tandem Ride SVG
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ghibli-tandem-ride-svg
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ghibli-tandem-ride-svg
 
 An SVG of a girl and her cat on joined bikes at golden hour in Ghibli style, compared against Opus 5.5.
 
@@ -36,6 +36,6 @@ create an SVG of a girl and her cat on joined bikes, golden hour, ghibli style
 > which model did it better?
 
 ---
-[Original post](https://x.com/marcthecreatorr/status/2120956699951628637) by @marcthecreatorr · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/ghibli-tandem-ride-svg)
+[Original post](https://x.com/marcthecreatorr/status/2120956699951628637) by @marcthecreatorr · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/ghibli-tandem-ride-svg)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

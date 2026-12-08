@@ -1,6 +1,6 @@
 # Rio Above the Clouds Film Comparison
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/rio-above-the-clouds-film-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/rio-above-the-clouds-film-comparison
 
 Four models make the same coded film of Rio above the clouds; Hydrogen was by far the cheapest but judged the weakest result.
 
@@ -40,6 +40,6 @@ Four models make the same coded film of Rio above the clouds; Hydrogen was by fa
 > What do you guys think? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2121701704139956250) by @EnvolDev · added to EvalCases on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/rio-above-the-clouds-film-comparison)
+[Original post](https://x.com/EnvolDev/status/2121701704139956250) by @EnvolDev · added to VibeBench on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/rio-above-the-clouds-film-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Opus 5.5 Blender and Unity Harbor Town
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor
 
 rewind02 showed a medieval harbor town under a clifftop castle, saying Opus 5.5 plus Blender plus Unity is all you need.
 
@@ -14,11 +14,11 @@ rewind02 showed a medieval harbor town under a clifftop castle, saying Opus 5.5 
 
 ## Output
 
-[![Opus 5.5 Blender and Unity Harbor Town — watch on EvalCases](https://files.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor/x-image-3affed83f84f.jpg)](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
+[![Opus 5.5 Blender and Unity Harbor Town — watch on VibeBench](https://files.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor/x-image-3affed83f84f.jpg)](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
 
 ---
-[Original post](https://x.com/rewind02/status/2129550074829001054) by @rewind02 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
+[Original post](https://x.com/rewind02/status/2129550074829001054) by @rewind02 · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

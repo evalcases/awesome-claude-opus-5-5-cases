@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally
 
 @exploraX_ gave MiniMax M4 and Claude Opus 5.5 the same prompt to build Halftone Rally, a comic-ink arcade racer made entirely from code.
 
@@ -193,15 +193,15 @@ Scope is frozen. Every iteration spends its whole budget on the failed rubric it
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer — watch on EvalCases](https://files.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally/x-image-d5c96a3e264d.jpg)](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
+[![MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer — watch on VibeBench](https://files.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally/x-image-d5c96a3e264d.jpg)](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
 
 ## What the author said
 
 > i gave both models the same prompt to build a 3D racing game entirely from code, with zero external 3D assets.
 
 ---
-[Original post](https://x.com/exploraX_/status/2129472318925652425) by @exploraX_ · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
+[Original post](https://x.com/exploraX_/status/2129472318925652425) by @exploraX_ · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

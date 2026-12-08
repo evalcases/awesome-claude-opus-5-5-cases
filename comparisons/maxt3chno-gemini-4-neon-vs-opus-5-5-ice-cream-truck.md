@@ -1,6 +1,6 @@
 # Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck
 
 maxt3chno ran the same 3D post-apocalyptic prompt through Blender CLI on Gemini 4 Neon x-high and Opus 5.5 x-high, showing both ice-cream-truck results in one labeled video, and asked how Opus can look worse for twice the time and cost.
 
@@ -14,9 +14,9 @@ maxt3chno ran the same 3D post-apocalyptic prompt through Blender CLI on Gemini 
 
 ## Side-by-side output
 
-[![Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck — watch on EvalCases](https://files.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck/x-image-0859b370334a.jpg)](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
+[![Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck — watch on VibeBench](https://files.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck/x-image-0859b370334a.jpg)](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
 
 ## What the author said
 
@@ -27,6 +27,6 @@ maxt3chno ran the same 3D post-apocalyptic prompt through Blender CLI on Gemini 
 > HOW does it even look worse for 2x the time and cost?
 
 ---
-[Original post](https://x.com/maxt3chno/status/2129581565843824872) by @maxt3chno · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
+[Original post](https://x.com/maxt3chno/status/2129581565843824872) by @maxt3chno · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

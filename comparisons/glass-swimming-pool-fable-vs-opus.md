@@ -1,6 +1,6 @@
 # Glass Swimming Pool: Fable vs Opus
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/glass-swimming-pool-fable-vs-opus
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/glass-swimming-pool-fable-vs-opus
 
 Fable and Opus each render a glass swimming pool from the same prompt.
 
@@ -32,6 +32,6 @@ Fable and Opus each render a glass swimming pool from the same prompt.
 > Which one did it better?
 
 ---
-[Original post](https://x.com/MrTacticalX/status/2119955647542542439) by @MrTacticalX · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/glass-swimming-pool-fable-vs-opus)
+[Original post](https://x.com/MrTacticalX/status/2119955647542542439) by @MrTacticalX · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/glass-swimming-pool-fable-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

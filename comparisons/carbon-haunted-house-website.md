@@ -1,6 +1,6 @@
 # Haunted House Website
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-haunted-house-website
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-haunted-house-website
 
 A haunted-house themed website, compared with Opus 5.5's take on the same brief.
 
@@ -19,9 +19,9 @@ Build a haunted house website
 
 ## Side-by-side output
 
-[![Haunted House Website — watch on EvalCases](https://files.evalcases.com/cases/carbon-haunted-house-website/video-1-poster-ecefe777af2e.jpg)](https://www.evalcases.com/cases/carbon-haunted-house-website)
+[![Haunted House Website — watch on VibeBench](https://files.evalcases.com/cases/carbon-haunted-house-website/video-1-poster-ecefe777af2e.jpg)](https://www.evalcases.com/cases/carbon-haunted-house-website)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-haunted-house-website)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-haunted-house-website)
 
 ## What the author said
 
@@ -32,6 +32,6 @@ Build a haunted house website
 > Which house are you walking into tonight?
 
 ---
-[Original post](https://x.com/keydol123/status/2116556350130163783) by @keydol123 · added to EvalCases on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-haunted-house-website)
+[Original post](https://x.com/keydol123/status/2116556350130163783) by @keydol123 · added to VibeBench on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-haunted-house-website)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

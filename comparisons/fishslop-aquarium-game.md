@@ -1,6 +1,6 @@
 # Fishslop Aquarium Game: Fable vs Opus
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/fishslop-aquarium-game
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/fishslop-aquarium-game
 
 Fable and Opus versions of the same aquarium game, compared side by side.
 
@@ -20,6 +20,6 @@ Fable and Opus versions of the same aquarium game, compared side by side.
 > Fable 5.2 built this in 76 minutes and it cost ~$42 in tokens. One of the best Fishslop runs I've seen for sure, but not significantly better than Opus 5.5 (esp. for the price)
 
 ---
-[Original post](https://x.com/theo/status/2119926277801144695) by @theo · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/fishslop-aquarium-game)
+[Original post](https://x.com/theo/status/2119926277801144695) by @theo · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/fishslop-aquarium-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

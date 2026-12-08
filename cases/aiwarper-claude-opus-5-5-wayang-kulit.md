@@ -1,6 +1,6 @@
 # Claude Opus 5.5 Japanese Wayang Kulit in Blender
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit
 
 AIWarper had Claude Opus 5.5 build a Japanese Wayang kulit shadow-puppet animation in Blender from a single image reference, finished in less than 15 minutes.
 
@@ -14,11 +14,11 @@ AIWarper had Claude Opus 5.5 build a Japanese Wayang kulit shadow-puppet animati
 
 ## Output
 
-[![Claude Opus 5.5 Japanese Wayang Kulit in Blender — watch on EvalCases](https://files.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit/x-image-bb5e9c864af0.jpg)](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
+[![Claude Opus 5.5 Japanese Wayang Kulit in Blender — watch on VibeBench](https://files.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit/x-image-bb5e9c864af0.jpg)](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
 
 ---
-[Original post](https://x.com/AIWarper/status/2129648538032451752) by @AIWarper · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
+[Original post](https://x.com/AIWarper/status/2129648538032451752) by @AIWarper · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

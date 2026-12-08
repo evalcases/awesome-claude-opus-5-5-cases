@@ -1,6 +1,6 @@
 # Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus
 
 A Three.js black hole with a bright accretion disk from GPT-6.2 Sol, shown above Opus 5.5's take on the same scene.
 
@@ -14,9 +14,9 @@ A Three.js black hole with a bright accretion disk from GPT-6.2 Sol, shown above
 
 ## Side-by-side output
 
-[![Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](../assets/threejs-black-hole-sol-vs-opus.jpg)](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
+[![Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5 — watch on VibeBench](../assets/threejs-black-hole-sol-vs-opus.jpg)](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A Three.js black hole with a bright accretion disk from GPT-6.2 Sol, shown above
 > I'VE NEVER BEEN THIS EXCITED!
 
 ---
-[Original post](https://x.com/TokenGremlin/status/2119423600692166703) by @TokenGremlin · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
+[Original post](https://x.com/TokenGremlin/status/2119423600692166703) by @TokenGremlin · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

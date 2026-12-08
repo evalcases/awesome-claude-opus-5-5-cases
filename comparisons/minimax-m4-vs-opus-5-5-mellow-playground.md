@@ -1,6 +1,6 @@
 # Mellow Character Playground: MiniMax M4 vs Claude Opus 5.5
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground
 
 Both models received the same Three.js prompt at their highest reasoning effort. MiniMax M4 (MAX) is on top and Claude Opus 5.5 (MAX) is on the bottom.
 
@@ -67,9 +67,9 @@ final check before delivering: the default view must show the whole character fr
 
 ## Side-by-side output
 
-[![Mellow Character Playground: MiniMax M4 vs Claude Opus 5.5 — watch on EvalCases](../assets/minimax-m4-vs-opus-5-5-mellow-playground.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
+[![Mellow Character Playground: MiniMax M4 vs Claude Opus 5.5 — watch on VibeBench](../assets/minimax-m4-vs-opus-5-5-mellow-playground.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
 
 ## What the author said
 
@@ -78,6 +78,6 @@ final check before delivering: the default view must show the whole character fr
 > Opus 5.5 is still a pretty tough model but which one do you prefer here?
 
 ---
-[Original post](https://x.com/marcthecreatorr/status/2128541614973043103) by @marcthecreatorr · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
+[Original post](https://x.com/marcthecreatorr/status/2128541614973043103) by @marcthecreatorr · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

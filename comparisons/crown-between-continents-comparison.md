@@ -1,6 +1,6 @@
 # The Crown Between Continents — GLM-5.4 vs Fable 5.2
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/crown-between-continents-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/crown-between-continents-comparison
 
 The same animated tectonic diorama — a ring of plates that opens to raise a glowing core — rendered by GLM-5.4, Gemini 4 Neon, Claude Fable 5.2, and Claude Opus 5.5 side by side; the author ranks GLM-5.4 top two, ahead of Opus 5.5.
 
@@ -13,9 +13,9 @@ The same animated tectonic diorama — a ring of plates that opens to raise a gl
 
 ## Side-by-side output
 
-[![The Crown Between Continents — GLM-5.4 vs Fable 5.2 — watch on EvalCases](https://files.evalcases.com/cases/crown-between-continents-comparison/video-1-poster-b9b0e6b3bb51.jpg)](https://www.evalcases.com/cases/crown-between-continents-comparison)
+[![The Crown Between Continents — GLM-5.4 vs Fable 5.2 — watch on VibeBench](https://files.evalcases.com/cases/crown-between-continents-comparison/video-1-poster-b9b0e6b3bb51.jpg)](https://www.evalcases.com/cases/crown-between-continents-comparison)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/crown-between-continents-comparison)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/crown-between-continents-comparison)
 
 ## What the author said
 
@@ -25,6 +25,6 @@ The same animated tectonic diorama — a ring of plates that opens to raise a gl
 > And we're talking about a model with around 700B parameters, I really wasn't expecting results this good!
 
 ---
-[Original post](https://x.com/SPAC89/status/2124760560445030409) by @SPAC89 · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/crown-between-continents-comparison)
+[Original post](https://x.com/SPAC89/status/2124760560445030409) by @SPAC89 · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/crown-between-continents-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

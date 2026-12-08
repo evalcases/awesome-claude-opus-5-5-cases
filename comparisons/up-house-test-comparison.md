@@ -1,6 +1,6 @@
 # Up House Test Comparison
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/up-house-test-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/up-house-test-comparison
 
 Four models recreate the flying balloon house from a reference image; Hydrogen was the fastest and cheapest but built a haunted-looking version.
 
@@ -32,6 +32,6 @@ Four models recreate the flying balloon house from a reference image; Hydrogen w
 > Was it worth 18x the price?
 
 ---
-[Original post](https://x.com/noclipepe/status/2121326233044537688) by @noclipepe · added to EvalCases on 2026-11-13 · [View on evalcases.com](https://www.evalcases.com/cases/up-house-test-comparison)
+[Original post](https://x.com/noclipepe/status/2121326233044537688) by @noclipepe · added to VibeBench on 2026-11-13 · [View on evalcases.com](https://www.evalcases.com/cases/up-house-test-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

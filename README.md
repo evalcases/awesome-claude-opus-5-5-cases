@@ -1,4 +1,4 @@
-# Awesome Claude Opus 5.5 cases
+# Awesome Claude Opus 5.5 cases: examples & prompts
 
 The best real-world Claude Opus 5.5 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
@@ -12,18 +12,18 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [VibeBench]
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/treyscalez-opus-5-5-vox-style-animation"><img src="assets/thumbs/treyscalez-opus-5-5-vox-style-animation.jpg" width="200" alt="Opus 5.5 Vox-Style Motion Graphics"></a><br><a href="cases/treyscalez-opus-5-5-vox-style-animation.md">Opus 5.5 Vox-Style Motion Graphics</a> · 👍 1.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor"><img src="assets/thumbs/rewind02-opus-5-5-blender-unity-harbor.jpg" width="200" alt="Opus 5.5 Blender and Unity Harbor Town"></a><br><a href="cases/rewind02-opus-5-5-blender-unity-harbor.md">Opus 5.5 Blender and Unity Harbor Town</a> · 👍 1.3k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot"><img src="assets/thumbs/vexo200-opus-5-5-iron-giant-godot.jpg" width="200" alt="Opus 5.5 Iron Giant Flight Gameplay in Godot"></a><br><a href="cases/vexo200-opus-5-5-iron-giant-godot.md">Opus 5.5 Iron Giant Flight Gameplay in Godot</a> · 👍 698</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van"><img src="assets/thumbs/maxt3chno-opus-5-5-blender-hippie-van.jpg" width="200" alt="Opus 5.5 Blender Hippie Van via MCP and CLI"></a><br><a href="cases/maxt3chno-opus-5-5-blender-hippie-van.md">Opus 5.5 Blender Hippie Van via MCP and CLI</a> · 👍 299</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot"><img src="assets/thumbs/vexo200-opus-5-5-iron-giant-godot.jpg" width="200" alt="Opus 5.5 Iron Giant Flight Gameplay in Godot"></a><br><a href="cases/vexo200-opus-5-5-iron-giant-godot.md">Opus 5.5 Iron Giant Flight Gameplay in Godot</a> · 👍 695</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene"><img src="assets/thumbs/aimevzulari-claude-opus-5-5-cerrahpasa-scene.jpg" width="200" alt="Claude Opus 5.5 Recreates the Cerrahpaşa Scene"></a><br><a href="cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene.md">Claude Opus 5.5 Recreates the Cerrahpaşa Scene</a> · 👍 223</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline"><img src="assets/thumbs/parazar-opus-5-5-galactic-racer-spline.jpg" width="200" alt="Opus 5.5 Builds a Galactic Racer in Spline"></a><br><a href="cases/parazar-opus-5-5-galactic-racer-spline.md">Opus 5.5 Builds a Galactic Racer in Spline</a> · 👍 151</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages"><img src="assets/thumbs/alexroyhe-opus-5-5-landing-pages.jpg" width="200" alt="Opus 5.5 Perfume and Watch Landing Pages"></a><br><a href="cases/alexroyhe-opus-5-5-landing-pages.md">Opus 5.5 Perfume and Watch Landing Pages</a> · 👍 102</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep"><img src="assets/thumbs/claude-opus-5-5-park-city-ski-house-mep.jpg" width="200" alt="Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图"></a><br><a href="cases/claude-opus-5-5-park-city-ski-house-mep.md">Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图</a> · 👍 283</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ovrento-claude-opus-5-5-eye-saccades"><img src="assets/thumbs/ovrento-claude-opus-5-5-eye-saccades.jpg" width="200" alt="Claude Opus 5.5 Eye Saccades Cutaway"></a><br><a href="cases/ovrento-claude-opus-5-5-eye-saccades.md">Claude Opus 5.5 Eye Saccades Cutaway</a> · 👍 91</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ovrento-claude-opus-5-5-eye-saccades"><img src="assets/thumbs/ovrento-claude-opus-5-5-eye-saccades.jpg" width="200" alt="Claude Opus 5.5 Eye Saccades Cutaway"></a><br><a href="cases/ovrento-claude-opus-5-5-eye-saccades.md">Claude Opus 5.5 Eye Saccades Cutaway</a> · 👍 91</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit"><img src="assets/thumbs/aiwarper-claude-opus-5-5-wayang-kulit.jpg" width="200" alt="Claude Opus 5.5 Japanese Wayang Kulit in Blender"></a><br><a href="cases/aiwarper-claude-opus-5-5-wayang-kulit.md">Claude Opus 5.5 Japanese Wayang Kulit in Blender</a> · 👍 73</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline"><img src="assets/thumbs/parazar-opus-5-5-galactic-racer-spline.jpg" width="200" alt="Opus 5.5 Builds a Galactic Racer in Spline"></a><br><a href="cases/parazar-opus-5-5-galactic-racer-spline.md">Opus 5.5 Builds a Galactic Racer in Spline</a> · 👍 151</td>
 </tr>
 </table>
 

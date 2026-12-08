@@ -14,9 +14,9 @@ A split comparison of the same pure-code video prompts (WebGL2 + GLSL, no extern
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos — play on EvalCases](https://files.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video/x-image-5c5f723d593f.jpg)](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
+[![MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos — watch on EvalCases](https://files.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video/x-image-5c5f723d593f.jpg)](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video) · [Video file](https://files.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video/x-video-24ba566fc565.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
 
 ## What the author said
 

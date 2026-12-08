@@ -14,9 +14,9 @@ Vexo200 built flight gameplay for a rusty iron giant with a mage on its shoulder
 
 ## Output
 
-[![Opus 5.5 Iron Giant Flight Gameplay in Godot — play on EvalCases](https://files.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot/x-image-7c1360e3d9c7.jpg)](https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot)
+[![Opus 5.5 Iron Giant Flight Gameplay in Godot — watch on EvalCases](https://files.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot/x-image-7c1360e3d9c7.jpg)](https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot) · [Video file](https://files.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot/x-video-9fd8c07db954.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot)
 
 **Note:** Author says the flight gameplay was built and tuned in Godot with Claude Opus 5.5, and later confirmed the clip is scaled-up Godot gameplay footage.
 

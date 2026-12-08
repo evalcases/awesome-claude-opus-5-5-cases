@@ -14,9 +14,9 @@ The peacock-riding-a-bicycle SVG test as a single animated HTML file — GLM-5.4
 
 ## Side-by-side output
 
-[![SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5 — play on EvalCases](https://files.evalcases.com/cases/svg-peacock-bicycle-comparison/video-1-poster-16cd38524e4e.jpg)](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
+[![SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/svg-peacock-bicycle-comparison/video-1-poster-16cd38524e4e.jpg)](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison) · [Video file](https://files.evalcases.com/cases/svg-peacock-bicycle-comparison/video-1-b0a36d6641b6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
 
 ## What the author said
 

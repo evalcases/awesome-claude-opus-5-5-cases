@@ -13,9 +13,9 @@
 
 ## Output
 
-[![Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图 — play on EvalCases](https://files.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep/x-image-9f8441f71d12.jpg)](https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep)
+[![Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图 — watch on EvalCases](https://files.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep/x-image-9f8441f71d12.jpg)](https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep) · [Video file](https://files.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep/x-video-2cc0ecb3bbb0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep)
 
 ---
 [Original post](https://x.com/Solvaix/status/2128581214688715224) by @Solvaix · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep)

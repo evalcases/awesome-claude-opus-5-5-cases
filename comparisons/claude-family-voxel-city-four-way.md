@@ -14,9 +14,9 @@
 
 ## Side-by-side output
 
-[![Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词 — play on EvalCases](https://files.evalcases.com/cases/claude-family-voxel-city-four-way/x-image-85c72f21dc20.jpg)](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
+[![Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词 — watch on EvalCases](https://files.evalcases.com/cases/claude-family-voxel-city-four-way/x-image-85c72f21dc20.jpg)](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/claude-family-voxel-city-four-way) · [Video file](https://files.evalcases.com/cases/claude-family-voxel-city-four-way/x-video-31929b3f6cba.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
 
 ## What the author said
 

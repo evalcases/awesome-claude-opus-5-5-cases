@@ -193,9 +193,9 @@ Scope is frozen. Every iteration spends its whole budget on the failed rubric it
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer — play on EvalCases](https://files.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally/x-image-d5c96a3e264d.jpg)](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
+[![MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer — watch on EvalCases](https://files.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally/x-image-d5c96a3e264d.jpg)](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally) · [Video file](https://files.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally/x-video-1009e17b94e9.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally)
 
 ## What the author said
 

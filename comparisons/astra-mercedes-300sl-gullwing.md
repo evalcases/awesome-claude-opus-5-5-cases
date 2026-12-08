@@ -13,9 +13,9 @@ A 3D Mercedes-Benz 300 SL Gullwing model, about 3x cheaper than Opus 5.5 on the 
 
 ## Side-by-side output
 
-[![Mercedes 300 SL Gullwing — play on EvalCases](https://files.evalcases.com/cases/astra-mercedes-300sl-gullwing/video-1-poster-6f0a1ed18dff.jpg)](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
+[![Mercedes 300 SL Gullwing — watch on EvalCases](https://files.evalcases.com/cases/astra-mercedes-300sl-gullwing/video-1-poster-6f0a1ed18dff.jpg)](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing) · [Video file](https://files.evalcases.com/cases/astra-mercedes-300sl-gullwing/video-1-7244b78659e0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
 
 ## What the author said
 

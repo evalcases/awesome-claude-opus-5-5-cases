@@ -13,9 +13,9 @@ A cutaway nine-cylinder radial engine animation compared across four models on a
 
 ## Side-by-side output
 
-[![Nine-Cylinder Radial Engine — play on EvalCases](https://files.evalcases.com/cases/carbon-radial-engine-comparison/video-1-poster-141b74a27b2b.jpg)](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
+[![Nine-Cylinder Radial Engine — watch on EvalCases](https://files.evalcases.com/cases/carbon-radial-engine-comparison/video-1-poster-141b74a27b2b.jpg)](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-radial-engine-comparison) · [Video file](https://files.evalcases.com/cases/carbon-radial-engine-comparison/video-1-53b784ceace7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
 
 ## What the author said
 

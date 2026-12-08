@@ -65,9 +65,9 @@ Final reply: absolute paths to `light-park.html` and `light-park.mp4`, the ffpro
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park — play on EvalCases](https://files.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park/x-image-d820ece296c1.jpg)](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
+[![MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park — watch on EvalCases](https://files.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park/x-image-d820ece296c1.jpg)](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park) · [Video file](https://files.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park/x-video-33514395964a.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
 
 ## What the author said
 

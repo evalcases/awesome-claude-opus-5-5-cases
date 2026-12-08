@@ -13,9 +13,9 @@ A 3D koi pond garden page called Stillwater, built from the same prompt by GPT-6
 
 ## Side-by-side output
 
-[![Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5 — play on EvalCases](https://files.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus/video-1-poster-725557aa5d37.jpg)](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
+[![Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus/video-1-poster-725557aa5d37.jpg)](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus) · [Video file](https://files.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus/video-1-29a2792e74e7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
 
 ## What the author said
 

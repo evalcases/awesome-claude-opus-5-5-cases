@@ -19,9 +19,9 @@ build a rotating miniature papercraft world, with a charming pelican riding a vi
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5: Papercraft Pelican World — play on EvalCases](https://files.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican/x-image-36a838ef64f6.jpg)](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
+[![MiniMax M4 vs Opus 5.5: Papercraft Pelican World — watch on EvalCases](https://files.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican/x-image-36a838ef64f6.jpg)](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican) · [Video file](https://files.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican/x-video-c47fa2a052ea.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
 
 ## What the author said
 

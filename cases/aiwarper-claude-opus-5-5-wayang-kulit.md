@@ -14,9 +14,9 @@ AIWarper had Claude Opus 5.5 build a Japanese Wayang kulit shadow-puppet animati
 
 ## Output
 
-[![Claude Opus 5.5 Japanese Wayang Kulit in Blender — play on EvalCases](https://files.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit/x-image-bb5e9c864af0.jpg)](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
+[![Claude Opus 5.5 Japanese Wayang Kulit in Blender — watch on EvalCases](https://files.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit/x-image-bb5e9c864af0.jpg)](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit) · [Video file](https://files.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit/x-video-b48d4e596ac8.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)
 
 ---
 [Original post](https://x.com/AIWarper/status/2129648538032451752) by @AIWarper · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit)

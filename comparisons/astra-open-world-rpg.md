@@ -14,9 +14,9 @@ A Zelda-like 3D open-world RPG with ruins, stone paths and a glowing golem boss,
 
 ## Side-by-side output
 
-[![Open-World RPG — play on EvalCases](https://files.evalcases.com/cases/astra-open-world-rpg/video-1-poster-8674d6af1ddb.jpg)](https://www.evalcases.com/cases/astra-open-world-rpg)
+[![Open-World RPG — watch on EvalCases](https://files.evalcases.com/cases/astra-open-world-rpg/video-1-poster-8674d6af1ddb.jpg)](https://www.evalcases.com/cases/astra-open-world-rpg)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-open-world-rpg) · [Video file](https://files.evalcases.com/cases/astra-open-world-rpg/video-1-c786861a4049.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-open-world-rpg)
 
 ## What the author said
 

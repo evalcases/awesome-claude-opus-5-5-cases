@@ -13,9 +13,9 @@ The same Alpine Gold airplane prompt run on GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.
 
 ## Side-by-side output
 
-[![Alpine Gold Plane: Four-Model Comparison — play on EvalCases](https://files.evalcases.com/cases/alpine-gold-plane-four-models/video-1-poster-d154bd6f581c.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
+[![Alpine Gold Plane: Four-Model Comparison — watch on EvalCases](https://files.evalcases.com/cases/alpine-gold-plane-four-models/video-1-poster-d154bd6f581c.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/alpine-gold-plane-four-models) · [Video file](https://files.evalcases.com/cases/alpine-gold-plane-four-models/video-1-698d54994b54.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
 
 ## What the author said
 

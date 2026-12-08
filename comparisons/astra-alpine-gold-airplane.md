@@ -13,9 +13,9 @@ A highly detailed 3D airplane from the "Alpine Gold" prompt, built in 46 minutes
 
 ## Side-by-side output
 
-[![Alpine Gold Airplane — play on EvalCases](https://files.evalcases.com/cases/astra-alpine-gold-airplane/video-1-poster-f0a45f8c029a.jpg)](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
+[![Alpine Gold Airplane — watch on EvalCases](https://files.evalcases.com/cases/astra-alpine-gold-airplane/video-1-poster-f0a45f8c029a.jpg)](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-alpine-gold-airplane) · [Video file](https://files.evalcases.com/cases/astra-alpine-gold-airplane/video-1-814c557ac80f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
 
 ## What the author said
 

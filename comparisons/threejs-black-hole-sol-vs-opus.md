@@ -14,9 +14,9 @@ A Three.js black hole with a bright accretion disk from GPT-6.2 Sol, shown above
 
 ## Side-by-side output
 
-[![Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5 — play on EvalCases](https://files.evalcases.com/cases/threejs-black-hole-sol-vs-opus/video-1-poster-36775d917cfe.jpg)](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
+[![Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/threejs-black-hole-sol-vs-opus/video-1-poster-36775d917cfe.jpg)](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus) · [Video file](https://files.evalcases.com/cases/threejs-black-hole-sol-vs-opus/video-1-8c4caf17341d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus)
 
 ## What the author said
 

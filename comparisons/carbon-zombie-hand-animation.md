@@ -13,9 +13,9 @@ A zombie hand rising from a grave, compared with Opus 5.5 and GPT-6 Astra on bui
 
 ## Side-by-side output
 
-[![Zombie Hand Animation — play on EvalCases](https://files.evalcases.com/cases/carbon-zombie-hand-animation/video-1-poster-d5d6e367c9b9.jpg)](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
+[![Zombie Hand Animation — watch on EvalCases](https://files.evalcases.com/cases/carbon-zombie-hand-animation/video-1-poster-d5d6e367c9b9.jpg)](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-zombie-hand-animation) · [Video file](https://files.evalcases.com/cases/carbon-zombie-hand-animation/video-1-7496b274460b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
 
 ## What the author said
 

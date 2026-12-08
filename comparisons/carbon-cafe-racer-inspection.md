@@ -13,9 +13,9 @@ A café racer motorcycle shown in X-ray, cutaway and exploded views, compared ag
 
 ## Side-by-side output
 
-[![Café Racer Inspection — play on EvalCases](https://files.evalcases.com/cases/carbon-cafe-racer-inspection/video-1-poster-b422c6d6cd5f.jpg)](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
+[![Café Racer Inspection — watch on EvalCases](https://files.evalcases.com/cases/carbon-cafe-racer-inspection/video-1-poster-b422c6d6cd5f.jpg)](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-cafe-racer-inspection) · [Video file](https://files.evalcases.com/cases/carbon-cafe-racer-inspection/video-1-da1a3a5f8fdb.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-cafe-racer-inspection)
 
 ## What the author said
 

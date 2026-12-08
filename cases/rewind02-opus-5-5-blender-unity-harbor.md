@@ -14,9 +14,9 @@ rewind02 showed a medieval harbor town under a clifftop castle, saying Opus 5.5 
 
 ## Output
 
-[![Opus 5.5 Blender and Unity Harbor Town — play on EvalCases](https://files.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor/x-image-3affed83f84f.jpg)](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
+[![Opus 5.5 Blender and Unity Harbor Town — watch on EvalCases](https://files.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor/x-image-3affed83f84f.jpg)](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor) · [Video file](https://files.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor/x-video-be1b8dedd98b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)
 
 ---
 [Original post](https://x.com/rewind02/status/2129550074829001054) by @rewind02 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor)

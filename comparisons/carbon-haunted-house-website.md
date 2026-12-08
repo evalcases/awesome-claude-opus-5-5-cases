@@ -19,9 +19,9 @@ Build a haunted house website
 
 ## Side-by-side output
 
-[![Haunted House Website — play on EvalCases](https://files.evalcases.com/cases/carbon-haunted-house-website/video-1-poster-ecefe777af2e.jpg)](https://www.evalcases.com/cases/carbon-haunted-house-website)
+[![Haunted House Website — watch on EvalCases](https://files.evalcases.com/cases/carbon-haunted-house-website/video-1-poster-ecefe777af2e.jpg)](https://www.evalcases.com/cases/carbon-haunted-house-website)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-haunted-house-website) · [Video file](https://files.evalcases.com/cases/carbon-haunted-house-website/video-1-448941f56c00.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-haunted-house-website)
 
 ## What the author said
 

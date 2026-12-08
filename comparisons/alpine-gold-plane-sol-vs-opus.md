@@ -13,9 +13,9 @@ A detailed airplane from the Alpine Gold prompt by GPT-6.2 Sol and Opus 5.5, wit
 
 ## Side-by-side output
 
-[![Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5 — play on EvalCases](https://files.evalcases.com/cases/alpine-gold-plane-sol-vs-opus/video-1-poster-521bb68924bd.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
+[![Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/alpine-gold-plane-sol-vs-opus/video-1-poster-521bb68924bd.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus) · [Video file](https://files.evalcases.com/cases/alpine-gold-plane-sol-vs-opus/video-1-cdb347d5b142.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
 
 ## What the author said
 

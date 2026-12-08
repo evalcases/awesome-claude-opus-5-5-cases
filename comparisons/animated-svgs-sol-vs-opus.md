@@ -14,9 +14,9 @@ A series of animated SVG prompts answered by both Opus 5.5 and GPT-6.2 Sol, comp
 
 ## Side-by-side output
 
-[![Animated SVGs: GPT-6.2 Sol vs Opus 5.5 — play on EvalCases](https://files.evalcases.com/cases/animated-svgs-sol-vs-opus/video-1-poster-74cee4d1d0b3.jpg)](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
+[![Animated SVGs: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/animated-svgs-sol-vs-opus/video-1-poster-74cee4d1d0b3.jpg)](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus) · [Video file](https://files.evalcases.com/cases/animated-svgs-sol-vs-opus/video-1-9e720b31f2e3.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
 
 ## What the author said
 

@@ -67,7 +67,9 @@ final check before delivering: the default view must show the whole character fr
 
 ## Side-by-side output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground) · [Video file](https://files.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground/x-video-ecd593803fe7.mp4)
+[![Mellow Character Playground: MiniMax M4 vs Claude Opus 5.5 — watch on EvalCases](../assets/minimax-m4-vs-opus-5-5-mellow-playground.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground)
 
 ## What the author said
 

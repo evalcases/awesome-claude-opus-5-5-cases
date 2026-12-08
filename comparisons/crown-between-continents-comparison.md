@@ -13,9 +13,9 @@ The same animated tectonic diorama — a ring of plates that opens to raise a gl
 
 ## Side-by-side output
 
-[![The Crown Between Continents — GLM-5.4 vs Fable 5.2 — play on EvalCases](https://files.evalcases.com/cases/crown-between-continents-comparison/video-1-poster-b9b0e6b3bb51.jpg)](https://www.evalcases.com/cases/crown-between-continents-comparison)
+[![The Crown Between Continents — GLM-5.4 vs Fable 5.2 — watch on EvalCases](https://files.evalcases.com/cases/crown-between-continents-comparison/video-1-poster-b9b0e6b3bb51.jpg)](https://www.evalcases.com/cases/crown-between-continents-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/crown-between-continents-comparison) · [Video file](https://files.evalcases.com/cases/crown-between-continents-comparison/video-1-8d688f622f1f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/crown-between-continents-comparison)
 
 ## What the author said
 

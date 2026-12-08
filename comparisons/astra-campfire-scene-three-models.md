@@ -13,9 +13,9 @@ A forest campfire scene with ferns and lively flames, built for $11.20.
 
 ## Side-by-side output
 
-[![Campfire Scene Across Three Models — play on EvalCases](https://files.evalcases.com/cases/astra-campfire-scene-three-models/video-1-poster-5bcc80ca5064.jpg)](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
+[![Campfire Scene Across Three Models — watch on EvalCases](https://files.evalcases.com/cases/astra-campfire-scene-three-models/video-1-poster-5bcc80ca5064.jpg)](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-campfire-scene-three-models) · [Video file](https://files.evalcases.com/cases/astra-campfire-scene-three-models/video-1-f127576c18df.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-campfire-scene-three-models)
 
 ## What the author said
 

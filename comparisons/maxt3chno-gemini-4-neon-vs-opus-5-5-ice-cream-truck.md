@@ -14,9 +14,9 @@ maxt3chno ran the same 3D post-apocalyptic prompt through Blender CLI on Gemini 
 
 ## Side-by-side output
 
-[![Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck — play on EvalCases](https://files.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck/x-image-0859b370334a.jpg)](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
+[![Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck — watch on EvalCases](https://files.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck/x-image-0859b370334a.jpg)](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck) · [Video file](https://files.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck/x-video-c55c8fd8dbff.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck)
 
 ## What the author said
 

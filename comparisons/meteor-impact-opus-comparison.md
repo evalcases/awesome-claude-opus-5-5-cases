@@ -13,9 +13,9 @@ A side-by-side coded meteor-impact scene where the suspected Opus 5.6 run finish
 
 ## Side-by-side output
 
-[![Meteor Impact — Opus 5.6 vs Opus 5.5 — play on EvalCases](https://files.evalcases.com/cases/meteor-impact-opus-comparison/video-1-poster-1e8216b6be5e.jpg)](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
+[![Meteor Impact — Opus 5.6 vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/meteor-impact-opus-comparison/video-1-poster-1e8216b6be5e.jpg)](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/meteor-impact-opus-comparison) · [Video file](https://files.evalcases.com/cases/meteor-impact-opus-comparison/video-1-f8da8d14eb51.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
 
 ## What the author said
 

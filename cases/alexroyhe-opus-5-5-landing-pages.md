@@ -13,9 +13,9 @@ alexroyhe generated landing-page designs with Claude Opus 5.5 from one prompt, i
 
 ## Output
 
-[![Opus 5.5 Perfume and Watch Landing Pages — play on EvalCases](https://files.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages/x-image-ca5ff92207fb.jpg)](https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages)
+[![Opus 5.5 Perfume and Watch Landing Pages — watch on EvalCases](https://files.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages/x-image-ca5ff92207fb.jpg)](https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages) · [Video file](https://files.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages/x-video-4c0a06bce57b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages)
 
 ---
 [Original post](https://x.com/alexroyhe/status/2129516699527340273) by @alexroyhe · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages)

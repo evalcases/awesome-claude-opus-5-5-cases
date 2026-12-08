@@ -20,9 +20,9 @@ Git, Kurtlar Vadisi'ndeki Cerrahpaşa sahnesini araştır, bul ve Kodla yeniden 
 
 ## Output
 
-[![Claude Opus 5.5 Recreates the Cerrahpaşa Scene — play on EvalCases](https://files.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene/x-image-7854a2633e1f.jpg)](https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene)
+[![Claude Opus 5.5 Recreates the Cerrahpaşa Scene — watch on EvalCases](https://files.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene/x-image-7854a2633e1f.jpg)](https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene) · [Video file](https://files.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene/x-video-9a322ceb203e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene)
 
 ---
 [Original post](https://x.com/AIMevzulari/status/2129670109677437295) by @AIMevzulari · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene)

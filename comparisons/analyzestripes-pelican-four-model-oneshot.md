@@ -14,9 +14,9 @@ Four models got the same pelican-on-a-bicycle prompt, one shot each: Step 5, Cla
 
 ## Side-by-side output
 
-[![Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans — play on EvalCases](https://files.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot/x-image-c9046d2f181b.jpg)](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
+[![Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans — watch on EvalCases](https://files.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot/x-image-c9046d2f181b.jpg)](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot) · [Video file](https://files.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot/x-video-1d80b1b12e0d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
 
 ## What the author said
 

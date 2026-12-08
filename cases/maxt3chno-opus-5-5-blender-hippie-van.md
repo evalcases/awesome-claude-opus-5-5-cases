@@ -14,9 +14,9 @@ maxt3chno used the same Opus 5.5 X-HIGH executor to model a 3D hippie van in Ble
 
 ## Output
 
-[![Opus 5.5 Blender Hippie Van via MCP and CLI — play on EvalCases](https://files.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van/x-image-4f2065250bd9.jpg)](https://www.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van)
+[![Opus 5.5 Blender Hippie Van via MCP and CLI — watch on EvalCases](https://files.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van/x-image-4f2065250bd9.jpg)](https://www.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van) · [Video file](https://files.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van/x-video-0e3e706536f9.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van)
 
 **Note:** 作者写了 Opus 5.5 X-HIGH。左为 Blender MCP，右为 Blender CLI，同一模型。
 

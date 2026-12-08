@@ -14,9 +14,9 @@ A split-screen animated SVG compares MiniMax M4 on top and Opus 5.5 on the botto
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5 Animated SVG — play on EvalCases](https://files.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg/x-image-b81c0f9cdd61.jpg)](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
+[![MiniMax M4 vs Opus 5.5 Animated SVG — watch on EvalCases](https://files.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg/x-image-b81c0f9cdd61.jpg)](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg) · [Video file](https://files.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg/x-video-3ecfdbe69fcd.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
 
 ## What the author said
 

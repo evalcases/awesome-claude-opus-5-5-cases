@@ -13,9 +13,9 @@ The Stormbreak Lighthouse prompt on GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.2 and Op
 
 ## Side-by-side output
 
-[![Stormbreak Lighthouse: Four-Model Comparison — play on EvalCases](https://files.evalcases.com/cases/stormbreak-lighthouse-four-models/video-1-poster-ce9243a187ac.jpg)](https://www.evalcases.com/cases/stormbreak-lighthouse-four-models)
+[![Stormbreak Lighthouse: Four-Model Comparison — watch on EvalCases](https://files.evalcases.com/cases/stormbreak-lighthouse-four-models/video-1-poster-ce9243a187ac.jpg)](https://www.evalcases.com/cases/stormbreak-lighthouse-four-models)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/stormbreak-lighthouse-four-models) · [Video file](https://files.evalcases.com/cases/stormbreak-lighthouse-four-models/video-1-376dd41ffe65.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/stormbreak-lighthouse-four-models)
 
 ## What the author said
 

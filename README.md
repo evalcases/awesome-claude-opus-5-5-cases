@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/claude-opus-5-5"><img src="assets/banner.png" width="100%" alt="Claude Opus 5.5 examples &amp; prompts on VibeBench"></a>
+
 # Awesome Claude Opus 5.5 cases: examples & prompts
 
 The best real-world Claude Opus 5.5 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
@@ -6,24 +8,49 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [VibeBench]
 **Released:** 2026-09-22  
 **On VibeBench:** https://www.evalcases.com/models/claude-opus-5-5
 
-## Cases (10)
+## Cases (27)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/twoclipping-opus-5-5-twoclipping-402193"><img src="assets/thumbs/twoclipping-opus-5-5-twoclipping-402193.jpg" width="200" alt="Opus 5.5: UI Morph Motion Design Loop"></a><br><a href="cases/twoclipping-opus-5-5-twoclipping-402193.md">Opus 5.5: UI Morph Motion Design Loop</a> · 👍 13k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/anabology-opus-5-5-anabology-491441"><img src="assets/thumbs/anabology-opus-5-5-anabology-491441.jpg" width="200" alt="Opus 5.5: Music-Led Progress Montage"></a><br><a href="cases/anabology-opus-5-5-anabology-491441.md">Opus 5.5: Music-Led Progress Montage</a> · 👍 16k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ajith-io-opus-5-5-ajith-io-890146"><img src="assets/thumbs/ajith-io-opus-5-5-ajith-io-890146.jpg" width="200" alt="Opus 5.5: Motion Designer Showreel"></a><br><a href="cases/ajith-io-opus-5-5-ajith-io-890146.md">Opus 5.5: Motion Designer Showreel</a> · 👍 4.3k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deedydas-opus-5-5-deedydas-252537"><img src="assets/thumbs/deedydas-opus-5-5-deedydas-252537.jpg" width="200" alt="Opus 5.5: Inference Startup Launch Video"></a><br><a href="cases/deedydas-opus-5-5-deedydas-252537.md">Opus 5.5: Inference Startup Launch Video</a> · 👍 3.3k</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/treyscalez-opus-5-5-vox-style-animation"><img src="assets/thumbs/treyscalez-opus-5-5-vox-style-animation.jpg" width="200" alt="Opus 5.5 Vox-Style Motion Graphics"></a><br><a href="cases/treyscalez-opus-5-5-vox-style-animation.md">Opus 5.5 Vox-Style Motion Graphics</a> · 👍 1.3k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547"><img src="assets/thumbs/ror-fly-opus-5-5-ror-fly-880547.jpg" width="200" alt="Opus 5.5: Cocktail Recipe Motion Graphic"></a><br><a href="cases/ror-fly-opus-5-5-ror-fly-880547.md">Opus 5.5: Cocktail Recipe Motion Graphic</a> · 👍 1.1k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rewind02-opus-5-5-blender-unity-harbor"><img src="assets/thumbs/rewind02-opus-5-5-blender-unity-harbor.jpg" width="200" alt="Opus 5.5 Blender and Unity Harbor Town"></a><br><a href="cases/rewind02-opus-5-5-blender-unity-harbor.md">Opus 5.5 Blender and Unity Harbor Town</a> · 👍 1.3k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/koldo2k-opus-5-5-koldo2k-778767"><img src="assets/thumbs/koldo2k-opus-5-5-koldo2k-778767.jpg" width="200" alt="Opus 5.5: Motion Graphics Animation"></a><br><a href="cases/koldo2k-opus-5-5-koldo2k-778767.md">Opus 5.5: Motion Graphics Animation</a> · 👍 707</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494"><img src="assets/thumbs/moritzkremb-opus-5-5-moritzkremb-466494.jpg" width="200" alt="Opus 5.5: SaaS Product Launch Video"></a><br><a href="cases/moritzkremb-opus-5-5-moritzkremb-466494.md">Opus 5.5: SaaS Product Launch Video</a> · 👍 446</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839"><img src="assets/thumbs/alexalbert-opus-5-5-alexalbert-274839.jpg" width="200" alt="Opus 5.5 + Blender: 1906 Market Street"></a><br><a href="cases/alexalbert-opus-5-5-alexalbert-274839.md">Opus 5.5 + Blender: 1906 Market Street</a> · 👍 1.2k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vexo200-opus-5-5-iron-giant-godot"><img src="assets/thumbs/vexo200-opus-5-5-iron-giant-godot.jpg" width="200" alt="Opus 5.5 Iron Giant Flight Gameplay in Godot"></a><br><a href="cases/vexo200-opus-5-5-iron-giant-godot.md">Opus 5.5 Iron Giant Flight Gameplay in Godot</a> · 👍 698</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gandamu-ml-opus-5-5-gandamu-ml-220530"><img src="assets/thumbs/gandamu-ml-opus-5-5-gandamu-ml-220530.jpg" width="200" alt="Opus 5.5: 90s Demoscene One-Shot"></a><br><a href="cases/gandamu-ml-opus-5-5-gandamu-ml-220530.md">Opus 5.5: 90s Demoscene One-Shot</a> · 👍 769</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lexnlin-opus-5-5-lexnlin-241739"><img src="assets/thumbs/lexnlin-opus-5-5-lexnlin-241739.jpg" width="200" alt="Opus 5.5: Monolith Wilds 3D World"></a><br><a href="cases/lexnlin-opus-5-5-lexnlin-241739.md">Opus 5.5: Monolith Wilds 3D World</a> · 👍 619</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312"><img src="assets/thumbs/michaelzsguo-opus-5-5-michaelzsguo-782312.jpg" width="200" alt="Opus 5.5: One-Prompt Sand Animation"></a><br><a href="cases/michaelzsguo-opus-5-5-michaelzsguo-782312.md">Opus 5.5: One-Prompt Sand Animation</a> · 👍 355</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/verbove-opus-5-5-verbove-268381"><img src="assets/thumbs/verbove-opus-5-5-verbove-268381.jpg" width="200" alt="Opus 5.5: MakerMap Product Morph Video"></a><br><a href="cases/verbove-opus-5-5-verbove-268381.md">Opus 5.5: MakerMap Product Morph Video</a> · 👍 245</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/linearuncle-opus-5-5-linearuncle-971663"><img src="assets/thumbs/linearuncle-opus-5-5-linearuncle-971663.jpg" width="200" alt="Opus 5.5 + Manim: Derivative Explainer"></a><br><a href="cases/linearuncle-opus-5-5-linearuncle-971663.md">Opus 5.5 + Manim: Derivative Explainer</a> · 👍 264</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maxt3chno-opus-5-5-blender-hippie-van"><img src="assets/thumbs/maxt3chno-opus-5-5-blender-hippie-van.jpg" width="200" alt="Opus 5.5 Blender Hippie Van via MCP and CLI"></a><br><a href="cases/maxt3chno-opus-5-5-blender-hippie-van.md">Opus 5.5 Blender Hippie Van via MCP and CLI</a> · 👍 299</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene"><img src="assets/thumbs/aimevzulari-claude-opus-5-5-cerrahpasa-scene.jpg" width="200" alt="Claude Opus 5.5 Recreates the Cerrahpaşa Scene"></a><br><a href="cases/aimevzulari-claude-opus-5-5-cerrahpasa-scene.md">Claude Opus 5.5 Recreates the Cerrahpaşa Scene</a> · 👍 223</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/melvynx-opus-5-5-melvynx-638493"><img src="assets/thumbs/melvynx-opus-5-5-melvynx-638493.jpg" width="200" alt="Opus 5.5: Lumail Motion Graphics Spot"></a><br><a href="cases/melvynx-opus-5-5-melvynx-638493.md">Opus 5.5: Lumail Motion Graphics Spot</a> · 👍 88</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline"><img src="assets/thumbs/parazar-opus-5-5-galactic-racer-spline.jpg" width="200" alt="Opus 5.5 Builds a Galactic Racer in Spline"></a><br><a href="cases/parazar-opus-5-5-galactic-racer-spline.md">Opus 5.5 Builds a Galactic Racer in Spline</a> · 👍 151</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages"><img src="assets/thumbs/alexroyhe-opus-5-5-landing-pages.jpg" width="200" alt="Opus 5.5 Perfume and Watch Landing Pages"></a><br><a href="cases/alexroyhe-opus-5-5-landing-pages.md">Opus 5.5 Perfume and Watch Landing Pages</a> · 👍 102</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep"><img src="assets/thumbs/claude-opus-5-5-park-city-ski-house-mep.jpg" width="200" alt="Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图"></a><br><a href="cases/claude-opus-5-5-park-city-ski-house-mep.md">Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图</a> · 👍 283</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alexroyhe-opus-5-5-landing-pages"><img src="assets/thumbs/alexroyhe-opus-5-5-landing-pages.jpg" width="200" alt="Opus 5.5 Perfume and Watch Landing Pages"></a><br><a href="cases/alexroyhe-opus-5-5-landing-pages.md">Opus 5.5 Perfume and Watch Landing Pages</a> · 👍 102</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lukasersil-opus-5-5-lukasersil-726495"><img src="assets/thumbs/lukasersil-opus-5-5-lukasersil-726495.jpg" width="200" alt="Opus 5.5: Motion Graphics Showreel"></a><br><a href="cases/lukasersil-opus-5-5-lukasersil-726495.md">Opus 5.5: Motion Graphics Showreel</a> · 👍 78</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-park-city-ski-house-mep"><img src="assets/thumbs/claude-opus-5-5-park-city-ski-house-mep.jpg" width="200" alt="Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图"></a><br><a href="cases/claude-opus-5-5-park-city-ski-house-mep.md">Claude Opus 5.5 绘制的帕克城滑雪屋机电平面图</a> · 👍 283</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ovrento-claude-opus-5-5-eye-saccades"><img src="assets/thumbs/ovrento-claude-opus-5-5-eye-saccades.jpg" width="200" alt="Claude Opus 5.5 Eye Saccades Cutaway"></a><br><a href="cases/ovrento-claude-opus-5-5-eye-saccades.md">Claude Opus 5.5 Eye Saccades Cutaway</a> · 👍 91</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwarper-claude-opus-5-5-wayang-kulit"><img src="assets/thumbs/aiwarper-claude-opus-5-5-wayang-kulit.jpg" width="200" alt="Claude Opus 5.5 Japanese Wayang Kulit in Blender"></a><br><a href="cases/aiwarper-claude-opus-5-5-wayang-kulit.md">Claude Opus 5.5 Japanese Wayang Kulit in Blender</a> · 👍 73</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mandelduck-opus-5-5-mandelduck-768972"><img src="assets/thumbs/mandelduck-opus-5-5-mandelduck-768972.jpg" width="200" alt="Opus 5.5: Cats in Starry Night Game"></a><br><a href="cases/mandelduck-opus-5-5-mandelduck-768972.md">Opus 5.5: Cats in Starry Night Game</a> · 👍 76</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604"><img src="assets/thumbs/zacxbt-opus-5-5-zacxbt-944604.jpg" width="200" alt="Opus 5.5: Pixel Town Vibe Game"></a><br><a href="cases/zacxbt-opus-5-5-zacxbt-944604.md">Opus 5.5: Pixel Town Vibe Game</a> · 👍 85</td>
 </tr>
 </table>
 

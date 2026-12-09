@@ -9,7 +9,7 @@ askKlaus gave MiniMax M4 and Claude Opus 5.5 the same prompt for a Need for Spee
 | Models | [MiniMax M4](https://github.com/evalcases/awesome-minimax-m4-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@askKlaus](https://x.com/askKlaus) |
-| Original post | 8.7k views · 25 likes · 0 reposts · 6 bookmarks · 10 replies (as of 2026-12-08) |
+| Original post | 8.7k views · 25 likes · 0 reposts · 6 bookmarks · 10 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 

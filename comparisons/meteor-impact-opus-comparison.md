@@ -9,7 +9,7 @@ A side-by-side coded meteor-impact scene where the suspected Opus 5.6 run finish
 | Models | [Claude Opus 5.6](https://www.evalcases.com/models/claude-opus-5-6) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@pr0mptcat](https://x.com/pr0mptcat) |
-| Original post | 21k views · 155 likes · 9 reposts · 10 replies (as of 2026-12-07) |
+| Original post | 21k views · 155 likes · 9 reposts · 40 bookmarks · 10 replies (as of 2026-12-08) |
 
 ## Side-by-side output
 

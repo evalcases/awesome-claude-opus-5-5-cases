@@ -9,7 +9,7 @@ parazar built a procedural web galactic racer with Claude Opus 5.5 in Spline thr
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@parazar](https://x.com/parazar) |
-| Original post | 12k views · 151 likes · 10 reposts · 97 bookmarks · 15 replies (as of 2026-12-08) |
+| Original post | 12k views · 152 likes · 10 reposts · 97 bookmarks · 15 replies (as of 2026-12-09) |
 
 ## Output
 

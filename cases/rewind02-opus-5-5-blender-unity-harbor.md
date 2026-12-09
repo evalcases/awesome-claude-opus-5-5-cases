@@ -10,7 +10,7 @@ rewind02 showed a medieval harbor town under a clifftop castle, saying Opus 5.5 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Game Engine |
 | Author | [@rewind02](https://x.com/rewind02) |
-| Original post | 106k views · 1.3k likes · 66 reposts · 1.3k bookmarks · 32 replies (as of 2026-12-08) |
+| Original post | 110k views · 1.3k likes · 65 reposts · 1.3k bookmarks · 32 replies (as of 2026-12-09) |
 
 ## Output
 

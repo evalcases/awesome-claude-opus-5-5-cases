@@ -9,7 +9,7 @@ GMI Cloud (@gmi_cloud) asked MiniMax M4 and Claude Opus 5.5 to build a rotating 
 | Models | [MiniMax M4](https://github.com/evalcases/awesome-minimax-m4-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@gmi_cloud](https://x.com/gmi_cloud) |
-| Original post | 5.1k views · 93 likes · 10 reposts · 15 bookmarks · 17 replies (as of 2026-12-08) |
+| Original post | 5.3k views · 97 likes · 11 reposts · 15 bookmarks · 17 replies (as of 2026-12-08) |
 
 ## Prompt
 

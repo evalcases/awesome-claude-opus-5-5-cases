@@ -112,9 +112,9 @@ Bar 9, DATA, 16-18 s, blueprint.
 
 ## Output
 
-[![One Pencil Line Motion Showreel](https://files.evalcases.com/cases/one-pencil-line-showreel/cover-4ac94fda811c.jpg)](https://www.evalcases.com/cases/one-pencil-line-showreel)
+[![One Pencil Line Motion Showreel — watch on VibeBench](https://files.evalcases.com/cases/one-pencil-line-showreel/x-image-085141dad5ad.jpg)](https://www.evalcases.com/cases/one-pencil-line-showreel)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-pencil-line-showreel)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-pencil-line-showreel)
 
 **Note:** Via @heyiamnick on X.
 

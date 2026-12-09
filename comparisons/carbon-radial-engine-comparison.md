@@ -6,7 +6,7 @@ A cutaway nine-cylinder radial engine animation compared across four models on a
 
 | | |
 |---|---|
-| Models | [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [Claude Opus 5.5](../README.md) vs [Gemini 4 Argon](https://github.com/evalcases/awesome-gemini-4-argon-cases) vs [GPT-6.1 Sol](https://www.evalcases.com/models/gpt-6-1-sol) |
+| Models | [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [Claude Opus 5.5](../README.md) vs [Gemini 4 Argon](https://github.com/evalcases/awesome-gemini-4-argon-cases) vs [GPT-6.1 Sol](https://github.com/evalcases/awesome-gpt-6-1-sol-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@olezhavich](https://x.com/olezhavich) |
 | Original post | 88k views · 337 likes · 27 reposts · 25 replies (as of 2026-12-07) |

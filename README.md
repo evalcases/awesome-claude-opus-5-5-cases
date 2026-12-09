@@ -8,7 +8,7 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 **Released:** 2026-09-22  
 **On EvalCases:** https://www.evalcases.com/models/claude-opus-5-5
 
-## Cases (29)
+## Cases (33)
 
 <table>
 <tr>
@@ -55,10 +55,16 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-blender-caped-hero"><img src="assets/thumbs/claude-opus-5-5-blender-caped-hero.jpg" width="200" alt="Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄"></a><br><a href="cases/claude-opus-5-5-blender-caped-hero.md">Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄</a> · 👍 37</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/profpicsou-opus-5-5-robotic-hand"><img src="assets/thumbs/profpicsou-opus-5-5-robotic-hand.jpg" width="200" alt="Opus 5.5 Robotic Hand Demonstration"></a><br><a href="cases/profpicsou-opus-5-5-robotic-hand.md">Opus 5.5 Robotic Hand Demonstration</a> · 👍 32</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakatayasha-opus-5-5-lumen-harbour"><img src="assets/thumbs/sakatayasha-opus-5-5-lumen-harbour.jpg" width="200" alt="Opus 5.5: Lumen Harbour, Then a Higgsfield Film Pass"></a><br><a href="cases/sakatayasha-opus-5-5-lumen-harbour.md">Opus 5.5: Lumen Harbour, Then a Higgsfield Film Pass</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/castr-ugc-ads-launch-film"><img src="assets/thumbs/castr-ugc-ads-launch-film.jpg" width="200" alt="castr UGC Ad Launch Film"></a><br><a href="cases/castr-ugc-ads-launch-film.md">castr UGC Ad Launch Film</a> · 👍 44</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-pencil-line-showreel"><img src="assets/thumbs/one-pencil-line-showreel.jpg" width="200" alt="One Pencil Line Motion Showreel"></a><br><a href="cases/one-pencil-line-showreel.md">One Pencil Line Motion Showreel</a> · 👍 31</td>
 </tr>
 </table>
 
-## Comparisons (41)
+## Comparisons (52)
 
 Claude Opus 5.5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -121,9 +127,24 @@ Claude Opus 5.5 side by side with other models. Each comparison also appears in 
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-peacock-bicycle-comparison"><img src="assets/thumbs/svg-peacock-bicycle-comparison.jpg" width="200" alt="SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5"></a><br><a href="comparisons/svg-peacock-bicycle-comparison.md">SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5</a> · 👍 101</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fable-5-2-vs-opus-5-5-battleship"><img src="assets/thumbs/fable-5-2-vs-opus-5-5-battleship.jpg" width="200" alt="Battleship: Claude Fable 5.2 vs Claude Opus 5.5"></a><br><a href="comparisons/fable-5-2-vs-opus-5-5-battleship.md">Battleship: Claude Fable 5.2 vs Claude Opus 5.5</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2125978916569436380"><img src="assets/thumbs/gapscan-cmp-2125978916569436380.jpg" width="200" alt="Opus 5.6 vs Opus 5.5 vs GPT-6.2 Astra vs GPT-6.2 Sol: Can Opus 5.6 (Next) hold up against the newest GPT-6.2?"></a><br><a href="comparisons/gapscan-cmp-2125978916569436380.md">Opus 5.6 vs Opus 5.5 vs GPT-6.2 Astra vs GPT-6.2 Sol: Can Opus 5.6 (Next) hold up against the newest GPT-6.2?</a> · 👍 52</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-wobbling-pineapple"><img src="assets/thumbs/astra-wobbling-pineapple.jpg" width="200" alt="Wobbling Pineapple"></a><br><a href="comparisons/astra-wobbling-pineapple.md">Wobbling Pineapple</a> · 👍 84</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-jaw-three-models"><img src="assets/thumbs/carbon-mechanical-jaw-three-models.jpg" width="200" alt="Mechanical Jaw Across Three Models"></a><br><a href="comparisons/carbon-mechanical-jaw-three-models.md">Mechanical Jaw Across Three Models</a> · 👍 84</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-v8-engine-inspection"><img src="assets/thumbs/carbon-v8-engine-inspection.jpg" width="200" alt="V8 Engine Inspection"></a><br><a href="comparisons/carbon-v8-engine-inspection.md">V8 Engine Inspection</a> · 👍 70</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-watch-inspection"><img src="assets/thumbs/carbon-mechanical-watch-inspection.jpg" width="200" alt="Mechanical Watch Inspection"></a><br><a href="comparisons/carbon-mechanical-watch-inspection.md">Mechanical Watch Inspection</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/askklaus-minimax-m4-vs-opus-5-5-nfs-game"><img src="assets/thumbs/askklaus-minimax-m4-vs-opus-5-5-nfs-game.jpg" width="200" alt="MiniMax M4 vs Opus 5.5: Need for Speed-Inspired Game"></a><br><a href="comparisons/askklaus-minimax-m4-vs-opus-5-5-nfs-game.md">MiniMax M4 vs Opus 5.5: Need for Speed-Inspired Game</a> · 👍 25</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-white-house-sol-vs-opus"><img src="assets/thumbs/3d-white-house-sol-vs-opus.jpg" width="200" alt="3D White House: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/3d-white-house-sol-vs-opus.md">3D White House: GPT-6.2 Sol vs Opus 5.5</a> · 👍 37</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video"><img src="assets/thumbs/one2x-m4-vs-opus-5-5-code-video.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos"></a><br><a href="comparisons/one2x-m4-vs-opus-5-5-code-video.md">MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos</a> · 👍 22</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>

@@ -1,6 +1,6 @@
 # Ultramarine: Two Model Generations, One 3D Task
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ultramarine-3d-generation-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ultramarine-3d-generation-comparison
 
 Two Claude model generations given the same Ultramarine 3D task, compared side by side.
 
@@ -24,6 +24,6 @@ Two Claude model generations given the same Ultramarine 3D task, compared side b
 > Fabulous
 
 ---
-[Original post](https://x.com/dom_scholz/status/2119933150025363661) by @dom_scholz · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/ultramarine-3d-generation-comparison)
+[Original post](https://x.com/dom_scholz/status/2119933150025363661) by @dom_scholz · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/ultramarine-3d-generation-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

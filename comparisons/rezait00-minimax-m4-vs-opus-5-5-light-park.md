@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park
 
 RezAIT00 用同一份 light park 提示词，对比 MiniMax M4、Claude Opus 5.5、Gemini 4 Neon 和 GPT-6.2 Astra 做的夜间体素灯光乐园。
 
@@ -65,15 +65,15 @@ Final reply: absolute paths to `light-park.html` and `light-park.mp4`, the ffpro
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park — watch on VibeBench](https://files.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park/x-image-d820ece296c1.jpg)](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
+[![MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park — watch on EvalCases](https://files.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park/x-image-d820ece296c1.jpg)](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
 
 ## What the author said
 
 > Minimax actually performed really well, opus is the most detailed, neon has a nice balance between time and details, and astra was just insanely fast.
 
 ---
-[Original post](https://x.com/RezAIT00/status/2128520591854428449) by @RezAIT00 · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
+[Original post](https://x.com/RezAIT00/status/2128520591854428449) by @RezAIT00 · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

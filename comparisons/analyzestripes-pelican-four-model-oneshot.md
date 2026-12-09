@@ -1,6 +1,6 @@
 # Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot
 
 Four models got the same pelican-on-a-bicycle prompt, one shot each: Step 5, Claude Opus 5.5, DeepSeek V4.1 Flash, and GLM 5.3 Flash, with close-ups of the pedals and crank.
 
@@ -14,15 +14,15 @@ Four models got the same pelican-on-a-bicycle prompt, one shot each: Step 5, Cla
 
 ## Side-by-side output
 
-[![Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans — watch on VibeBench](https://files.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot/x-image-c9046d2f181b.jpg)](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
+[![Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans — watch on EvalCases](https://files.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot/x-image-c9046d2f181b.jpg)](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
 
 ## What the author said
 
 > Which run would you keep?
 
 ---
-[Original post](https://x.com/analyzestripes/status/2128749847041691957) by @analyzestripes · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
+[Original post](https://x.com/analyzestripes/status/2128749847041691957) by @analyzestripes · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

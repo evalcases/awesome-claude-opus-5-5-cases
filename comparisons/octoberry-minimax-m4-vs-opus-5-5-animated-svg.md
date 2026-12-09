@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.5 Animated SVG
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg
 
 A split-screen animated SVG compares MiniMax M4 on top and Opus 5.5 on the bottom, moving from a cloud-wrapped lighthouse to a line-drawn bird and a fox stepping out of a book. The author says both did well, but MiniMax looks better.
 
@@ -14,15 +14,15 @@ A split-screen animated SVG compares MiniMax M4 on top and Opus 5.5 on the botto
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5 Animated SVG — watch on VibeBench](https://files.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg/x-image-b81c0f9cdd61.jpg)](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
+[![MiniMax M4 vs Opus 5.5 Animated SVG — watch on EvalCases](https://files.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg/x-image-b81c0f9cdd61.jpg)](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
 
 ## What the author said
 
 > Both did well tbh but Minimax actually looks better,Or my eyes are broken.
 
 ---
-[Original post](https://x.com/Octoberry/status/2128857658073416085) by @Octoberry · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
+[Original post](https://x.com/Octoberry/status/2128857658073416085) by @Octoberry · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video
 
 A split comparison of the same pure-code video prompts (WebGL2 + GLSL, no external assets), with MiniMax M4 on top and Claude Opus 5.5 on the bottom, including a neon flower and a motion-graphics reel.
 
@@ -14,15 +14,15 @@ A split comparison of the same pure-code video prompts (WebGL2 + GLSL, no extern
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos — watch on VibeBench](https://files.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video/x-image-5c5f723d593f.jpg)](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
+[![MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos — watch on EvalCases](https://files.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video/x-image-5c5f723d593f.jpg)](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
 
 ## What the author said
 
 > MiniMax M4 is already matching Claude Opus 5.5 on code-video visuals!
 
 ---
-[Original post](https://x.com/One2xDatalab/status/2128748443170754945) by @One2xDatalab · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
+[Original post](https://x.com/One2xDatalab/status/2128748443170754945) by @One2xDatalab · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

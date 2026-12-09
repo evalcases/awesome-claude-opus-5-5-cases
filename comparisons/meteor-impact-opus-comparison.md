@@ -1,6 +1,6 @@
 # Meteor Impact — Opus 5.6 vs Opus 5.5
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/meteor-impact-opus-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/meteor-impact-opus-comparison
 
 A side-by-side coded meteor-impact scene where the suspected Opus 5.6 run finishes in 13 minutes versus 30 minutes for Opus 5.5.
 
@@ -13,9 +13,9 @@ A side-by-side coded meteor-impact scene where the suspected Opus 5.6 run finish
 
 ## Side-by-side output
 
-[![Meteor Impact — Opus 5.6 vs Opus 5.5 — watch on VibeBench](https://files.evalcases.com/cases/meteor-impact-opus-comparison/video-1-poster-1e8216b6be5e.jpg)](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
+[![Meteor Impact — Opus 5.6 vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/meteor-impact-opus-comparison/video-1-poster-1e8216b6be5e.jpg)](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A side-by-side coded meteor-impact scene where the suspected Opus 5.6 run finish
 > Release it, Anthropic. Let everyone build
 
 ---
-[Original post](https://x.com/pr0mptcat/status/2126011438485643591) by @pr0mptcat · added to VibeBench on 2026-11-27 · [View on evalcases.com](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
+[Original post](https://x.com/pr0mptcat/status/2126011438485643591) by @pr0mptcat · added to EvalCases on 2026-11-27 · [View on evalcases.com](https://www.evalcases.com/cases/meteor-impact-opus-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

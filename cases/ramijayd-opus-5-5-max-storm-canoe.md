@@ -1,6 +1,6 @@
 # Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe
 
 ramijayd ran the same Three.js thunderstorm canoe prompt, quoted from a post about Astra 6.3 Max, on Opus 5.5 Max, and posted the resulting scene of a canoe in a storm.
 
@@ -20,13 +20,13 @@ In threeJS, make a quick game demo scene: (I trust your taste), an extremely rea
 
 ## Output
 
-[![Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt — watch on VibeBench](https://files.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe/poster-c8bad3e35289.jpg)](https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe)
+[![Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt — watch on EvalCases](https://files.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe/poster-c8bad3e35289.jpg)](https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe)
 
 **Note:** 作者写的是 Opus 5.5 Max。模型库没有带 Max 后缀的独立条目，按基础模型 claude-opus-5-5 收录，档位记在说明里。
 
 ---
-[Original post](https://x.com/ramijayd/status/2129795288323785136) by @ramijayd · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe)
+[Original post](https://x.com/ramijayd/status/2129795288323785136) by @ramijayd · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

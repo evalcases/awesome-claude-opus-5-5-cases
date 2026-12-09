@@ -1,6 +1,6 @@
 # Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/claude-family-voxel-city-four-way
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/claude-family-voxel-city-four-way
 
 作者用同一提示词让四个模型各自生成体素城市，并按 Haiku、Sonnet、Opus、Fable 的顺序叠在同一画面里对比。
 
@@ -14,15 +14,15 @@
 
 ## Side-by-side output
 
-[![Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词 — watch on VibeBench](https://files.evalcases.com/cases/claude-family-voxel-city-four-way/x-image-85c72f21dc20.jpg)](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
+[![Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词 — watch on EvalCases](https://files.evalcases.com/cases/claude-family-voxel-city-four-way/x-image-85c72f21dc20.jpg)](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
 
 ## What the author said
 
 > Imagine paying $12.35 for a city that cannot even count its own residents
 
 ---
-[Original post](https://x.com/ridark_eth/status/2128594031512822015) by @ridark_eth · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
+[Original post](https://x.com/ridark_eth/status/2128594031512822015) by @ridark_eth · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/claude-family-voxel-city-four-way)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

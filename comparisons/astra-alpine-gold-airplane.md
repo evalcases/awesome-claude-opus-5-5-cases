@@ -1,6 +1,6 @@
 # Alpine Gold Airplane
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-alpine-gold-airplane
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-alpine-gold-airplane
 
 A highly detailed 3D airplane from the "Alpine Gold" prompt, built in 46 minutes for $9.62.
 
@@ -13,9 +13,9 @@ A highly detailed 3D airplane from the "Alpine Gold" prompt, built in 46 minutes
 
 ## Side-by-side output
 
-[![Alpine Gold Airplane — watch on VibeBench](https://files.evalcases.com/cases/astra-alpine-gold-airplane/video-1-poster-f0a45f8c029a.jpg)](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
+[![Alpine Gold Airplane — watch on EvalCases](https://files.evalcases.com/cases/astra-alpine-gold-airplane/video-1-poster-f0a45f8c029a.jpg)](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
 
 ## What the author said
 
@@ -38,6 +38,6 @@ A highly detailed 3D airplane from the "Alpine Gold" prompt, built in 46 minutes
 > Is Anthropic in trouble? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2122803967272866254) by @EnvolDev · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
+[Original post](https://x.com/EnvolDev/status/2122803967272866254) by @EnvolDev · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-alpine-gold-airplane)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

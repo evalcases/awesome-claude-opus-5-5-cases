@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.5: Papercraft Pelican World
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican
 
 GMI Cloud (@gmi_cloud) asked MiniMax M4 and Claude Opus 5.5 to build a rotating miniature papercraft world with a pelican riding a vintage bicycle in the foreground.
 
@@ -19,15 +19,15 @@ build a rotating miniature papercraft world, with a charming pelican riding a vi
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.5: Papercraft Pelican World — watch on VibeBench](https://files.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican/x-image-36a838ef64f6.jpg)](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
+[![MiniMax M4 vs Opus 5.5: Papercraft Pelican World — watch on EvalCases](https://files.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican/x-image-36a838ef64f6.jpg)](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
 
 ## What the author said
 
 > we asked both models to build a rotating miniature papercraft world, with a charming pelican riding a vintage bicycle in the foreground
 
 ---
-[Original post](https://x.com/gmi_cloud/status/2128990027518804068) by @gmi_cloud · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
+[Original post](https://x.com/gmi_cloud/status/2128990027518804068) by @gmi_cloud · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus
 
 A detailed airplane from the Alpine Gold prompt by GPT-6.2 Sol and Opus 5.5, with Sol over 15x cheaper and 5x faster.
 
@@ -13,9 +13,9 @@ A detailed airplane from the Alpine Gold prompt by GPT-6.2 Sol and Opus 5.5, wit
 
 ## Side-by-side output
 
-[![Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5 — watch on VibeBench](https://files.evalcases.com/cases/alpine-gold-plane-sol-vs-opus/video-1-poster-521bb68924bd.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
+[![Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/alpine-gold-plane-sol-vs-opus/video-1-poster-521bb68924bd.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
 
 ## What the author said
 
@@ -37,6 +37,6 @@ A detailed airplane from the Alpine Gold prompt by GPT-6.2 Sol and Opus 5.5, wit
 > Is OpenAI back? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2122788867694858629) by @EnvolDev · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
+[Original post](https://x.com/EnvolDev/status/2122788867694858629) by @EnvolDev · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

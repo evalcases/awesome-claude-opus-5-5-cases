@@ -1,6 +1,6 @@
 # Opus 5.5 vs GPT-6.2 Astra Jelly Crab
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab
 
 A split video of the same jelly-crab task, with ChatGPT-6.2 Astra on top and Claude Opus 5.5 on the bottom.
 
@@ -13,15 +13,15 @@ A split video of the same jelly-crab task, with ChatGPT-6.2 Astra on top and Cla
 
 ## Side-by-side output
 
-[![Opus 5.5 vs GPT-6.2 Astra Jelly Crab — watch on VibeBench](https://files.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab/x-image-73a3c2938a8b.jpg)](https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab)
+[![Opus 5.5 vs GPT-6.2 Astra Jelly Crab — watch on EvalCases](https://files.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab/x-image-73a3c2938a8b.jpg)](https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab)
 
 ## What the author said
 
 > Look at the colors on Astra’s crab.
 
 ---
-[Original post](https://x.com/vib3coded/status/2127345206743732571) by @vib3coded · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab)
+[Original post](https://x.com/vib3coded/status/2127345206743732571) by @vib3coded · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

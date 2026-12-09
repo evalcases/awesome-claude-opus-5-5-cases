@@ -1,6 +1,6 @@
 # Mercedes 300 SL Gullwing
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing
 
 A 3D Mercedes-Benz 300 SL Gullwing model, about 3x cheaper than Opus 5.5 on the same prompt.
 
@@ -13,9 +13,9 @@ A 3D Mercedes-Benz 300 SL Gullwing model, about 3x cheaper than Opus 5.5 on the 
 
 ## Side-by-side output
 
-[![Mercedes 300 SL Gullwing — watch on VibeBench](https://files.evalcases.com/cases/astra-mercedes-300sl-gullwing/video-1-poster-6f0a1ed18dff.jpg)](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
+[![Mercedes 300 SL Gullwing — watch on EvalCases](https://files.evalcases.com/cases/astra-mercedes-300sl-gullwing/video-1-poster-6f0a1ed18dff.jpg)](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
 
 ## What the author said
 
@@ -26,6 +26,6 @@ A 3D Mercedes-Benz 300 SL Gullwing model, about 3x cheaper than Opus 5.5 on the 
 > OpenAI is so back in the game.
 
 ---
-[Original post](https://x.com/rubenssoto_ai/status/2123055984243511482) by @rubenssoto_ai · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
+[Original post](https://x.com/rubenssoto_ai/status/2123055984243511482) by @rubenssoto_ai · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-mercedes-300sl-gullwing)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

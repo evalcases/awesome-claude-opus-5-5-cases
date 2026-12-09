@@ -1,6 +1,6 @@
 # Alpine Gold Plane: Four-Model Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/alpine-gold-plane-four-models
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/alpine-gold-plane-four-models
 
 The same Alpine Gold airplane prompt run on GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.2 and Opus 5.5, compared side by side with cost and time for each.
 
@@ -13,9 +13,9 @@ The same Alpine Gold airplane prompt run on GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.
 
 ## Side-by-side output
 
-[![Alpine Gold Plane: Four-Model Comparison — watch on VibeBench](https://files.evalcases.com/cases/alpine-gold-plane-four-models/video-1-poster-d154bd6f581c.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
+[![Alpine Gold Plane: Four-Model Comparison — watch on EvalCases](https://files.evalcases.com/cases/alpine-gold-plane-four-models/video-1-poster-d154bd6f581c.jpg)](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
 
 ## What the author said
 
@@ -38,6 +38,6 @@ The same Alpine Gold airplane prompt run on GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.
 > Is Anthropic in trouble? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2122803967272866254) by @EnvolDev · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
+[Original post](https://x.com/EnvolDev/status/2122803967272866254) by @EnvolDev · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/alpine-gold-plane-four-models)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

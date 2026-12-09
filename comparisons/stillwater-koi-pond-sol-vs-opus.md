@@ -1,6 +1,6 @@
 # Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus
 
 A 3D koi pond garden page called Stillwater, built from the same prompt by GPT-6.2 Sol and Opus 5.5 at their highest reasoning settings.
 
@@ -13,9 +13,9 @@ A 3D koi pond garden page called Stillwater, built from the same prompt by GPT-6
 
 ## Side-by-side output
 
-[![Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5 — watch on VibeBench](https://files.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus/video-1-poster-725557aa5d37.jpg)](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
+[![Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus/video-1-poster-725557aa5d37.jpg)](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
 
 ## What the author said
 
@@ -37,6 +37,6 @@ A 3D koi pond garden page called Stillwater, built from the same prompt by GPT-6
 > Which one do you think won this comparison?
 
 ---
-[Original post](https://x.com/vikktorrrre/status/2119473712751649201) by @vikktorrrre · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
+[Original post](https://x.com/vikktorrrre/status/2119473712751649201) by @vikktorrrre · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

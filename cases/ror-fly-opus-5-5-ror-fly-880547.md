@@ -1,6 +1,6 @@
 # Opus 5.5: Cocktail Recipe Motion Graphic
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547
 
 Ror_Fly used Claude Opus 5.5: A cooking recipe is translated into a JavaScript or HTML motion graphic.
 
@@ -19,11 +19,11 @@ We're going to try a little test. Do you think you could render a recipe motion 
 
 ## Output
 
-[![Opus 5.5: Cocktail Recipe Motion Graphic — watch on VibeBench](https://files.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547/x-image-7f9cdd9635d3.jpg)](https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547)
+[![Opus 5.5: Cocktail Recipe Motion Graphic — watch on EvalCases](https://files.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547/x-image-7f9cdd9635d3.jpg)](https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547)
 
 ---
-[Original post](https://x.com/Ror_Fly/status/2102853258582880547) by @Ror_Fly · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547)
+[Original post](https://x.com/Ror_Fly/status/2102853258582880547) by @Ror_Fly · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ror-fly-opus-5-5-ror-fly-880547)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

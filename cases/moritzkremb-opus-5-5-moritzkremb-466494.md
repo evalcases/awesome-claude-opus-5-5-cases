@@ -1,6 +1,6 @@
 # Opus 5.5: SaaS Product Launch Video
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494
 
 moritzkremb used Claude Opus 5.5: A product launch video concept assembled with SVG and GSAP transitions.
 
@@ -13,11 +13,11 @@ moritzkremb used Claude Opus 5.5: A product launch video concept assembled with 
 
 ## Output
 
-[![Opus 5.5: SaaS Product Launch Video — watch on VibeBench](https://files.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494/poster-17f477c7ee8f.jpg)](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
+[![Opus 5.5: SaaS Product Launch Video — watch on EvalCases](https://files.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494/poster-17f477c7ee8f.jpg)](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
 
 ---
-[Original post](https://x.com/moritzkremb/status/2103066071838466494) by @moritzkremb · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
+[Original post](https://x.com/moritzkremb/status/2103066071838466494) by @moritzkremb · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

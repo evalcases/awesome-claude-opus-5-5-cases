@@ -1,6 +1,6 @@
 # Open-World RPG
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-open-world-rpg
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-open-world-rpg
 
 A Zelda-like 3D open-world RPG with ruins, stone paths and a glowing golem boss, from one prompt.
 
@@ -14,9 +14,9 @@ A Zelda-like 3D open-world RPG with ruins, stone paths and a glowing golem boss,
 
 ## Side-by-side output
 
-[![Open-World RPG — watch on VibeBench](https://files.evalcases.com/cases/astra-open-world-rpg/video-1-poster-8674d6af1ddb.jpg)](https://www.evalcases.com/cases/astra-open-world-rpg)
+[![Open-World RPG — watch on EvalCases](https://files.evalcases.com/cases/astra-open-world-rpg/video-1-poster-8674d6af1ddb.jpg)](https://www.evalcases.com/cases/astra-open-world-rpg)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-open-world-rpg)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-open-world-rpg)
 
 ## What the author said
 
@@ -41,6 +41,6 @@ A Zelda-like 3D open-world RPG with ruins, stone paths and a glowing golem boss,
 > My rating at the end of the video.
 
 ---
-[Original post](https://x.com/noclipepe/status/2117222592536789149) by @noclipepe · added to VibeBench on 2026-11-02 · [View on evalcases.com](https://www.evalcases.com/cases/astra-open-world-rpg)
+[Original post](https://x.com/noclipepe/status/2117222592536789149) by @noclipepe · added to EvalCases on 2026-11-02 · [View on evalcases.com](https://www.evalcases.com/cases/astra-open-world-rpg)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

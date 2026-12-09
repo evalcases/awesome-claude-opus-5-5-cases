@@ -1,6 +1,6 @@
 # SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/svg-peacock-bicycle-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/svg-peacock-bicycle-comparison
 
 The peacock-riding-a-bicycle SVG test as a single animated HTML file — GLM-5.4's flowing tail-feather scene holds up against Claude Opus 5.5 (high) side by side.
 
@@ -14,9 +14,9 @@ The peacock-riding-a-bicycle SVG test as a single animated HTML file — GLM-5.4
 
 ## Side-by-side output
 
-[![SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5 — watch on VibeBench](https://files.evalcases.com/cases/svg-peacock-bicycle-comparison/video-1-poster-16cd38524e4e.jpg)](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
+[![SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/svg-peacock-bicycle-comparison/video-1-poster-16cd38524e4e.jpg)](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
 
 ## What the author said
 
@@ -27,6 +27,6 @@ The peacock-riding-a-bicycle SVG test as a single animated HTML file — GLM-5.4
 > can you see what i see?
 
 ---
-[Original post](https://x.com/SahilPanhotra/status/2124798575809077306) by @SahilPanhotra · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
+[Original post](https://x.com/SahilPanhotra/status/2124798575809077306) by @SahilPanhotra · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/svg-peacock-bicycle-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

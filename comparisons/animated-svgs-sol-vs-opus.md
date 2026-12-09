@@ -1,6 +1,6 @@
 # Animated SVGs: GPT-6.2 Sol vs Opus 5.5
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/animated-svgs-sol-vs-opus
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/animated-svgs-sol-vs-opus
 
 A series of animated SVG prompts answered by both Opus 5.5 and GPT-6.2 Sol, compared one after another.
 
@@ -14,15 +14,15 @@ A series of animated SVG prompts answered by both Opus 5.5 and GPT-6.2 Sol, comp
 
 ## Side-by-side output
 
-[![Animated SVGs: GPT-6.2 Sol vs Opus 5.5 — watch on VibeBench](https://files.evalcases.com/cases/animated-svgs-sol-vs-opus/video-1-poster-74cee4d1d0b3.jpg)](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
+[![Animated SVGs: GPT-6.2 Sol vs Opus 5.5 — watch on EvalCases](https://files.evalcases.com/cases/animated-svgs-sol-vs-opus/video-1-poster-74cee4d1d0b3.jpg)](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
 
 ## What the author said
 
 > Opus 5.5 vs GPT-6.2 Sol: animated SVGs
 
 ---
-[Original post](https://x.com/Ananth7e/status/2119473497504428334) by @Ananth7e · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
+[Original post](https://x.com/Ananth7e/status/2119473497504428334) by @Ananth7e · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/animated-svgs-sol-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

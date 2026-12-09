@@ -1,6 +1,6 @@
 # Zombie Hand Animation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-zombie-hand-animation
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-zombie-hand-animation
 
 A zombie hand rising from a grave, compared with Opus 5.5 and GPT-6 Astra on build time and cost.
 
@@ -13,9 +13,9 @@ A zombie hand rising from a grave, compared with Opus 5.5 and GPT-6 Astra on bui
 
 ## Side-by-side output
 
-[![Zombie Hand Animation — watch on VibeBench](https://files.evalcases.com/cases/carbon-zombie-hand-animation/video-1-poster-d5d6e367c9b9.jpg)](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
+[![Zombie Hand Animation — watch on EvalCases](https://files.evalcases.com/cases/carbon-zombie-hand-animation/video-1-poster-d5d6e367c9b9.jpg)](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
 
 ## What the author said
 
@@ -34,6 +34,6 @@ A zombie hand rising from a grave, compared with Opus 5.5 and GPT-6 Astra on bui
 > Halloween test via http://aimlapi.com
 
 ---
-[Original post](https://x.com/noclipepe/status/2116445289468850366) by @noclipepe · added to VibeBench on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
+[Original post](https://x.com/noclipepe/status/2116445289468850366) by @noclipepe · added to EvalCases on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-zombie-hand-animation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

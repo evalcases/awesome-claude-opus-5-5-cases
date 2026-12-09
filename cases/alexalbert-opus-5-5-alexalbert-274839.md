@@ -1,6 +1,6 @@
 # Opus 5.5 + Blender: 1906 Market Street
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839
 
 alexalbert__ used Claude Opus 5.5: A browser era brief to recreate a 1906 San Francisco street scene in three dimensions.
 
@@ -14,11 +14,11 @@ alexalbert__ used Claude Opus 5.5: A browser era brief to recreate a 1906 San Fr
 
 ## Output
 
-[![Opus 5.5 + Blender: 1906 Market Street — watch on VibeBench](https://files.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839/x-image-a1700ceebd51.jpg)](https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839)
+[![Opus 5.5 + Blender: 1906 Market Street — watch on EvalCases](https://files.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839/x-image-a1700ceebd51.jpg)](https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839)
 
 ---
-[Original post](https://x.com/alexalbert__/status/2102466523164274839) by @alexalbert__ · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839)
+[Original post](https://x.com/alexalbert__/status/2102466523164274839) by @alexalbert__ · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/alexalbert-opus-5-5-alexalbert-274839)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-opus-5-5-cases/issues/new)._

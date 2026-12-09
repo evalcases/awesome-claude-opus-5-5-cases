@@ -57,9 +57,9 @@ Ask me for the inputs, then show me the beat map and 6 stills (open, box, brief,
 
 ## Output
 
-[![castr UGC Ad Launch Film](https://files.evalcases.com/cases/castr-ugc-ads-launch-film/cover-08b591cbd6c7.jpg)](https://www.evalcases.com/cases/castr-ugc-ads-launch-film)
+[![castr UGC Ad Launch Film — watch on VibeBench](https://files.evalcases.com/cases/castr-ugc-ads-launch-film/x-image-c6b02896dd0c.jpg)](https://www.evalcases.com/cases/castr-ugc-ads-launch-film)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/castr-ugc-ads-launch-film)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/castr-ugc-ads-launch-film)
 
 **Note:** Via @twoclipping on X.
 

@@ -10,7 +10,7 @@ A split comparison of the same pure-code video prompts (WebGL2 + GLSL, no extern
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | Shader, WebGL / WebGPU |
 | Author | [@One2xDatalab](https://x.com/One2xDatalab) |
-| Original post | 5.1k views · 22 likes · 1 reposts · 5 bookmarks · 8 replies (as of 2026-12-08) |
+| Original post | 5.2k views · 24 likes · 1 reposts · 4 bookmarks · 8 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 

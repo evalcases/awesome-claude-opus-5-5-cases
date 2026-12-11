@@ -10,7 +10,7 @@ AIWarper had Claude Opus 5.5 build a Japanese Wayang kulit shadow-puppet animati
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@AIWarper](https://x.com/AIWarper) |
-| Original post | 3.8k views · 75 likes · 4 reposts · 41 bookmarks · 7 replies (as of 2026-12-08) |
+| Original post | 3.9k views · 75 likes · 4 reposts · 42 bookmarks · 7 replies (as of 2026-12-11) |
 
 ## Output
 

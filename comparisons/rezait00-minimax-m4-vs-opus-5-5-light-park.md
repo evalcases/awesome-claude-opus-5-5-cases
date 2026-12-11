@@ -10,7 +10,7 @@ RezAIT00 用同一份 light park 提示词，对比 MiniMax M4、Claude Opus 5.5
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | Three.js, Voxel |
 | Author | [@RezAIT00](https://x.com/RezAIT00) |
-| Original post | 13k views · 112 likes · 9 reposts · 23 bookmarks · 18 replies (as of 2026-12-08) |
+| Original post | 13k views · 111 likes · 9 reposts · 23 bookmarks · 18 replies (as of 2026-12-11) |
 
 ## Prompt
 

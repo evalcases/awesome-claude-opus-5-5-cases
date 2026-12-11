@@ -9,7 +9,7 @@ treyscalez made a Vox-style animation with Opus 5.5, using a skill and voice-ove
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@treyscalez](https://x.com/treyscalez) |
-| Original post | 109k views · 1.3k likes · 77 reposts · 2.1k bookmarks · 20 replies (as of 2026-12-09) |
+| Original post | 113k views · 1.3k likes · 78 reposts · 2.1k bookmarks · 21 replies (as of 2026-12-11) |
 
 ## Output
 

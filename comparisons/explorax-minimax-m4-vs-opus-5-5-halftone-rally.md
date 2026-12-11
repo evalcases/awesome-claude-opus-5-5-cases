@@ -10,7 +10,7 @@
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@exploraX_](https://x.com/exploraX_) |
-| Original post | 9.1k views · 86 likes · 3 reposts · 27 bookmarks · 12 replies (as of 2026-12-08) |
+| Original post | 9.4k views · 87 likes · 3 reposts · 27 bookmarks · 12 replies (as of 2026-12-11) |
 
 ## Prompt
 

@@ -10,7 +10,7 @@ maxt3chno used the same Opus 5.5 X-HIGH executor to model a 3D hippie van in Ble
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 35k views · 301 likes · 15 reposts · 301 bookmarks · 19 replies (as of 2026-12-11) |
+| Original post | 35k views · 301 likes · 15 reposts · 300 bookmarks · 19 replies (as of 2026-12-12) |
 
 ## Output
 

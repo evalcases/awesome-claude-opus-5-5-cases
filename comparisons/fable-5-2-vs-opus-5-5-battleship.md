@@ -9,7 +9,7 @@ A Battleship match the author set up for the two models to play against each oth
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 2.3k views · 51 likes · 0 reposts · 25 bookmarks · 17 replies (as of 2026-12-11) |
+| Original post | 2.3k views · 51 likes · 0 reposts · 25 bookmarks · 17 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

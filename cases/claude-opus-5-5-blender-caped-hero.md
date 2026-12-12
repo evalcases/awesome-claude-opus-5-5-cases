@@ -10,7 +10,7 @@
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@0xpeepai](https://x.com/0xpeepai) |
-| Original post | 4.3k views · 35 likes · 1 reposts · 34 bookmarks · 0 replies (as of 2026-12-11) |
+| Original post | 4.3k views · 35 likes · 1 reposts · 34 bookmarks · 0 replies (as of 2026-12-12) |
 
 ## Prompt
 

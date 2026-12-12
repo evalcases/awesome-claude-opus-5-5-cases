@@ -10,7 +10,7 @@ AIMevzulari asked Claude Opus 5.5 to research the Cerrahpaşa scene from Kurtlar
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Canvas |
 | Author | [@AIMevzulari](https://x.com/AIMevzulari) |
-| Original post | 60k views · 220 likes · 9 reposts · 196 bookmarks · 12 replies (as of 2026-12-11) |
+| Original post | 60k views · 220 likes · 9 reposts · 196 bookmarks · 12 replies (as of 2026-12-12) |
 
 ## Prompt
 

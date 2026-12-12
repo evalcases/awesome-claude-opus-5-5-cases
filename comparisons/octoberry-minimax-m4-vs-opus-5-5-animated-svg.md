@@ -10,7 +10,7 @@ A split-screen animated SVG compares MiniMax M4 on top and Opus 5.5 on the botto
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | SVG |
 | Author | [@Octoberry](https://x.com/Octoberry) |
-| Original post | 7.4k views · 152 likes · 8 reposts · 23 bookmarks · 16 replies (as of 2026-12-09) |
+| Original post | 7.4k views · 152 likes · 8 reposts · 23 bookmarks · 16 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 

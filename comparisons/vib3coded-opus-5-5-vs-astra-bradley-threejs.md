@@ -10,7 +10,7 @@ A split comparison of the same task to build a Bradley fighting vehicle in Three
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 5.1k views · 76 likes · 13 reposts · 30 bookmarks · 29 replies (as of 2026-12-11) |
+| Original post | 5.1k views · 76 likes · 13 reposts · 30 bookmarks · 29 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

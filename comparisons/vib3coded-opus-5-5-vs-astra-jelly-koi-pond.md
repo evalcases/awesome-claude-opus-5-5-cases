@@ -9,7 +9,7 @@ A split comparison of the same jelly koi pond task: ChatGPT-6.2 Astra on top and
 | Models | [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 4.2k views · 80 likes · 15 reposts · 35 bookmarks · 19 replies (as of 2026-12-11) |
+| Original post | 4.2k views · 80 likes · 15 reposts · 35 bookmarks · 19 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

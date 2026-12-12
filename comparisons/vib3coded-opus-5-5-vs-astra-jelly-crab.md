@@ -9,7 +9,7 @@ A split video of the same jelly-crab task, with ChatGPT-6.2 Astra on top and Cla
 | Models | [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 4.2k views · 82 likes · 19 reposts · 30 bookmarks · 34 replies (as of 2026-12-11) |
+| Original post | 4.2k views · 83 likes · 19 reposts · 30 bookmarks · 34 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

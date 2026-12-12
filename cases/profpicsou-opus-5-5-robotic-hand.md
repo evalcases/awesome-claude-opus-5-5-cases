@@ -9,7 +9,7 @@ A 3D robotic hand with joint-angle readouts, a grip-force meter, and a labeled p
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@profpicsou](https://x.com/profpicsou) |
-| Original post | 5.8k views · 32 likes · 1 reposts · 21 bookmarks · 11 replies (as of 2026-12-11) |
+| Original post | 5.8k views · 32 likes · 1 reposts · 21 bookmarks · 11 replies (as of 2026-12-12) |
 
 ## Output
 

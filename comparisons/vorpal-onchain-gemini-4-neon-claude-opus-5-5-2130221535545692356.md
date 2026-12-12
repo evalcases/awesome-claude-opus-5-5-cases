@@ -14,7 +14,7 @@ the result wasn't wha
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | Three.js |
 | Author | [@vorpal_onchain](https://x.com/vorpal_onchain) |
-| Original post | 32k views · 66 likes · 2 reposts · 18 bookmarks · 35 replies (as of 2026-12-11) |
+| Original post | 32k views · 66 likes · 2 reposts · 18 bookmarks · 35 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

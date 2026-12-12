@@ -9,7 +9,7 @@ Another head-to-head where GPT-6.3 Astra finishes faster and cheaper than Opus 5
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 38k views · 114 likes · 17 reposts · 52 bookmarks · 24 replies (as of 2026-12-12) |
+| Original post | 50k views · 161 likes · 20 reposts · 63 bookmarks · 29 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

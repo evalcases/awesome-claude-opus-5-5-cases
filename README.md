@@ -5,7 +5,7 @@
 The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Anthropic  
-**Released:** 2026-09-22  
+**Released:** 2026-09-21  
 **On EvalCases:** https://www.evalcases.com/models/claude-opus-5-5
 
 ## Cases (34)

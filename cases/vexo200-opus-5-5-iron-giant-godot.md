@@ -10,7 +10,7 @@ Vexo200 built flight gameplay for a rusty iron giant with a mage on its shoulder
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@Vexo200](https://x.com/Vexo200) |
-| Original post | 49k views · 701 likes · 27 reposts · 564 bookmarks · 9 replies (as of 2026-12-13) |
+| Original post | 49k views · 700 likes · 27 reposts · 562 bookmarks · 9 replies (as of 2026-12-14) |
 
 ## Output
 

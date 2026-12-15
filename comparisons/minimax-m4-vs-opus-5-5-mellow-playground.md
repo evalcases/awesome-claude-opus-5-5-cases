@@ -10,7 +10,7 @@ Both models received the same Three.js prompt at their highest reasoning effort.
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@marcthecreatorr](https://x.com/marcthecreatorr) |
-| Original post | 18k views · 237 likes · 13 reposts · 49 bookmarks · 27 replies (as of 2026-12-14) |
+| Original post | 18k views · 237 likes · 13 reposts · 49 bookmarks · 27 replies (as of 2026-12-15) |
 
 ## Prompt
 

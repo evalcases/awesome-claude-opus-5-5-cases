@@ -8,7 +8,7 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 **Released:** 2026-09-21  
 **On EvalCases:** https://www.evalcases.com/models/claude-opus-5-5
 
-## Cases (40)
+## Cases (41)
 
 <table>
 <tr>
@@ -63,12 +63,15 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604"><img src="assets/thumbs/zacxbt-opus-5-5-zacxbt-944604.jpg" width="200" alt="Opus 5.5: Pixel Town Vibe Game"></a><br><a href="cases/zacxbt-opus-5-5-zacxbt-944604.md">Opus 5.5: Pixel Town Vibe Game</a> · 👍 85</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe"><img src="assets/thumbs/ramijayd-opus-5-5-max-storm-canoe.jpg" width="200" alt="Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt"></a><br><a href="cases/ramijayd-opus-5-5-max-storm-canoe.md">Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt</a> · 👍 60</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/farm-and-steal-animals-browser-game"><img src="assets/thumbs/farm-and-steal-animals-browser-game.jpg" width="200" alt="3D browser farm game where you steal animals from next door"></a><br><a href="cases/farm-and-steal-animals-browser-game.md">3D browser farm game where you steal animals from next door</a> · 👍 43</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-blender-caped-hero"><img src="assets/thumbs/claude-opus-5-5-blender-caped-hero.jpg" width="200" alt="Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄"></a><br><a href="cases/claude-opus-5-5-blender-caped-hero.md">Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄</a> · 👍 35</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ink-in-water-glass-simulation"><img src="assets/thumbs/ink-in-water-glass-simulation.jpg" width="200" alt="Colored ink dispersing in a glass of water simulation"></a><br><a href="cases/ink-in-water-glass-simulation.md">Colored ink dispersing in a glass of water simulation</a> · 👍 51</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-blender-caped-hero"><img src="assets/thumbs/claude-opus-5-5-blender-caped-hero.jpg" width="200" alt="Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄"></a><br><a href="cases/claude-opus-5-5-blender-caped-hero.md">Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄</a> · 👍 35</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/profpicsou-opus-5-5-robotic-hand"><img src="assets/thumbs/profpicsou-opus-5-5-robotic-hand.jpg" width="200" alt="Opus 5.5 Robotic Hand Demonstration"></a><br><a href="cases/profpicsou-opus-5-5-robotic-hand.md">Opus 5.5 Robotic Hand Demonstration</a> · 👍 32</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakatayasha-opus-5-5-lumen-harbour"><img src="assets/thumbs/sakatayasha-opus-5-5-lumen-harbour.jpg" width="200" alt="Opus 5.5: Lumen Harbour, Then a Higgsfield Film Pass"></a><br><a href="cases/sakatayasha-opus-5-5-lumen-harbour.md">Opus 5.5: Lumen Harbour, Then a Higgsfield Film Pass</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/castr-ugc-ads-launch-film"><img src="assets/thumbs/castr-ugc-ads-launch-film.jpg" width="200" alt="castr UGC Ad Launch Film"></a><br><a href="cases/castr-ugc-ads-launch-film.md">castr UGC Ad Launch Film</a> · 👍 44</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-pencil-line-showreel"><img src="assets/thumbs/one-pencil-line-showreel.jpg" width="200" alt="One Pencil Line Motion Showreel"></a><br><a href="cases/one-pencil-line-showreel.md">One Pencil Line Motion Showreel</a> · 👍 31</td>
 </tr>
 </table>

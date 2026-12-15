@@ -9,7 +9,7 @@ Same freestyle swimming pool simulation shown in four stacked panels: GPT-6.3 As
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [Claude Opus 5.5](../README.md) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@AI_Screening](https://x.com/AI_Screening) |
-| Original post | 6.1k views · 39 likes · 2 reposts · 6 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 9.6k views · 51 likes · 2 reposts · 12 bookmarks · 7 replies (as of 2026-12-15) |
 
 ## Side-by-side output
 

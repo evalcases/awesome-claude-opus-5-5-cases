@@ -9,7 +9,7 @@ Claude Opus 5.5 builds New York from one chart—every building on its real foot
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 24k views · 148 likes · 13 reposts · 184 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 27k views · 168 likes · 14 reposts · 220 bookmarks · 10 replies (as of 2026-12-15) |
 
 ## Output
 

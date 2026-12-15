@@ -9,7 +9,7 @@ Same Iron Viaduct prompt stacked three ways: GPT-6.3 Astra on top, Fable 5.2 in 
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@i](https://x.com/i) |
-| Original post | 9.1k views · 35 likes · 4 reposts · 12 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 33k views · 97 likes · 8 reposts · 41 bookmarks · 8 replies (as of 2026-12-15) |
 
 ## Side-by-side output
 

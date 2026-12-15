@@ -13,9 +13,9 @@ parazar built a procedural web galactic racer with Claude Opus 5.5 in Spline thr
 
 ## Output
 
-[![Opus 5.5 Builds a Galactic Racer in Spline — watch on EvalCases](https://files.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline/x-image-01144c4306ff.jpg)](https://www.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline)
+[![Opus 5.5 Builds a Galactic Racer in Spline](https://files.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline/x-image-01144c4306ff.jpg)](https://www.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/parazar-opus-5-5-galactic-racer-spline)
+[Output link](https://my.spline.design/galacticrace-wXfIq0y1NDqr68uIAB6Mmhah/)
 
 **Note:** Author says the agent played the game, took screenshots, critiqued itself, and iterated; textures and engine sound were generated in code.
 

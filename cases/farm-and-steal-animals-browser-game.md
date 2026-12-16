@@ -9,7 +9,7 @@ A 3D browser game built over four days: you run a farm and steal animals from th
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Tschinkel_](https://x.com/Tschinkel_) |
-| Original post | 3.8k views · 43 likes · 1 reposts · 34 bookmarks · 11 replies (as of 2026-12-15) |
+| Original post | 4.9k views · 53 likes · 1 reposts · 39 bookmarks · 14 replies (as of 2026-12-16) |
 
 ## Output
 

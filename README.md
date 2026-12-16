@@ -69,7 +69,7 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/city-to-smash-game-opus"><img src="assets/thumbs/city-to-smash-game-opus.jpg" width="200" alt="Roblox City-to-Smash Game with Growing Sizes"></a><br><a href="cases/city-to-smash-game-opus.md">Roblox City-to-Smash Game with Growing Sizes</a> · 👍 34</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zacxbt-opus-5-5-zacxbt-944604"><img src="assets/thumbs/zacxbt-opus-5-5-zacxbt-944604.jpg" width="200" alt="Opus 5.5: Pixel Town Vibe Game"></a><br><a href="cases/zacxbt-opus-5-5-zacxbt-944604.md">Opus 5.5: Pixel Town Vibe Game</a> · 👍 85</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ramijayd-opus-5-5-max-storm-canoe"><img src="assets/thumbs/ramijayd-opus-5-5-max-storm-canoe.jpg" width="200" alt="Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt"></a><br><a href="cases/ramijayd-opus-5-5-max-storm-canoe.md">Opus 5.5 Max: Three.js Thunderstorm Canoe Scene, Same Prompt</a> · 👍 60</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ink-in-water-glass-simulation"><img src="assets/thumbs/ink-in-water-glass-simulation.jpg" width="200" alt="Colored ink dispersing in a glass of water simulation"></a><br><a href="cases/ink-in-water-glass-simulation.md">Colored ink dispersing in a glass of water simulation</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ink-in-water-glass-simulation"><img src="assets/thumbs/ink-in-water-glass-simulation.jpg" width="200" alt="Colored ink dispersing in a glass of water simulation"></a><br><a href="cases/ink-in-water-glass-simulation.md">Colored ink dispersing in a glass of water simulation</a> · 👍 52</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-opus-5-5-blender-caped-hero"><img src="assets/thumbs/claude-opus-5-5-blender-caped-hero.jpg" width="200" alt="Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄"></a><br><a href="cases/claude-opus-5-5-blender-caped-hero.md">Claude Opus 5.5 在 Blender 里绑骨会飞的披风英雄</a> · 👍 35</td>
@@ -84,7 +84,7 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 </tr>
 </table>
 
-## Comparisons (61)
+## Comparisons (62)
 
 Claude Opus 5.5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -175,11 +175,12 @@ Claude Opus 5.5 side by side with other models. Each comparison also appears in 
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video"><img src="assets/thumbs/one2x-m4-vs-opus-5-5-code-video.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos"></a><br><a href="comparisons/one2x-m4-vs-opus-5-5-code-video.md">MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos</a> · 👍 25</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>

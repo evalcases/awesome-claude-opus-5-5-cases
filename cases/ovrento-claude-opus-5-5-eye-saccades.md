@@ -9,7 +9,7 @@ Ovrento recreated how the eyes jump and settle with Claude Opus 5.5, in a 3D orb
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Ovrento](https://x.com/Ovrento) |
-| Original post | 6.4k views · 95 likes · 6 reposts · 82 bookmarks · 7 replies (as of 2026-12-15) |
+| Original post | 6.4k views · 95 likes · 6 reposts · 82 bookmarks · 7 replies (as of 2026-12-16) |
 
 ## Output
 

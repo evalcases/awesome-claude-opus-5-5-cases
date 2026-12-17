@@ -9,7 +9,7 @@ A speed painting of an anime girl with long hair in a red Santa outfit, drawn st
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@promptprxncess](https://x.com/promptprxncess) |
-| Original post | 7k views · 28 likes · 0 reposts · 3 bookmarks · 7 replies (as of 2026-12-16) |
+| Original post | 561k views · 257 likes · 15 reposts · 110 bookmarks · 161 replies (as of 2026-12-17) |
 
 ## Output
 

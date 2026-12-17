@@ -9,7 +9,7 @@ A recreation of a launch video introducing Opus 5.6, made with Claude Opus 5.5. 
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@withbassam](https://x.com/withbassam) |
-| Original post | 22k views · 100 likes · 9 reposts · 80 bookmarks · 12 replies (as of 2026-12-16) |
+| Original post | 23k views · 102 likes · 9 reposts · 85 bookmarks · 12 replies (as of 2026-12-17) |
 
 ## Output
 

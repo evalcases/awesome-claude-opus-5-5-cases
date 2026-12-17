@@ -85,7 +85,7 @@ The best real-world Claude Opus 5.5 outputs people posted, picked by [EvalCases]
 </tr>
 </table>
 
-## Comparisons (67)
+## Comparisons (66)
 
 Claude Opus 5.5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -189,13 +189,12 @@ Claude Opus 5.5 side by side with other models. Each comparison also appears in 
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 

@@ -10,7 +10,7 @@ maxt3chno ran the same 3D post-apocalyptic prompt through Blender CLI on Gemini 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 6k views · 80 likes · 6 reposts · 30 bookmarks · 9 replies (as of 2026-12-16) |
+| Original post | 6k views · 80 likes · 6 reposts · 30 bookmarks · 9 replies (as of 2026-12-17) |
 
 ## Side-by-side output
 

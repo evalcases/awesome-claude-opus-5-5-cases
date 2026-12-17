@@ -9,7 +9,7 @@ A side-by-side video of a 3D night scene of a canal town with lit buildings: the
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@aapakari](https://x.com/aapakari) |
-| Original post | 3.8k views · 57 likes · 1 reposts · 2 bookmarks · 26 replies (as of 2026-12-16) |
+| Original post | 3.8k views · 56 likes · 1 reposts · 2 bookmarks · 26 replies (as of 2026-12-17) |
 
 ## Side-by-side output
 

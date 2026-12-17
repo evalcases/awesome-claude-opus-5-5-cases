@@ -9,7 +9,7 @@ A simulation of a smart city with ubiquitous surveillance, where you can follow 
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@shashj](https://x.com/shashj) |
-| Original post | 12k views · 71 likes · 18 reposts · 51 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 16k views · 86 likes · 23 reposts · 63 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 2x2 grid of the same 3D sky city and airship explorer prompt in pure code: Dee
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Kimi K3.1 Pro](https://www.evalcases.com/models/kimi-k3-1-pro) vs [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@karanC_12](https://x.com/karanC_12) |
-| Original post | 9.1k views · 119 likes · 7 reposts · 15 bookmarks · 13 replies (as of 2026-12-16) |
+| Original post | 9.2k views · 119 likes · 7 reposts · 15 bookmarks · 16 replies (as of 2026-12-16) |
 
 ## Side-by-side output
 

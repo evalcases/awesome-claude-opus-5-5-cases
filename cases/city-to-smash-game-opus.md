@@ -9,7 +9,7 @@ A Roblox game in which the player smashes a city that grows in size across stage
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xKense1](https://x.com/0xKense1) |
-| Original post | 3.2k views · 34 likes · 3 reposts · 40 bookmarks · 4 replies (as of 2026-12-16) |
+| Original post | 5.6k views · 51 likes · 3 reposts · 63 bookmarks · 4 replies (as of 2026-12-17) |
 
 ## Output
 

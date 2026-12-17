@@ -9,7 +9,7 @@ A motion design promo made entirely in code by Opus 5.5 in minutes: the Twitch l
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ZAKEditing](https://x.com/ZAKEditing) |
-| Original post | 6.7k views · 105 likes · 7 reposts · 82 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 6.8k views · 107 likes · 7 reposts · 82 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

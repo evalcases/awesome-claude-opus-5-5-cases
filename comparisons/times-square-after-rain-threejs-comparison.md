@@ -9,7 +9,7 @@ Three stacked Three.js recreations of Times Square after the rain, built only fr
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 6.3k views · 36 likes · 5 reposts · 14 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 16k views · 74 likes · 6 reposts · 36 bookmarks · 10 replies (as of 2026-12-18) |
 
 ## Prompt
 

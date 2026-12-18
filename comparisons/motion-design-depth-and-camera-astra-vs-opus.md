@@ -9,7 +9,7 @@ Side-by-side motion design pieces from the same prompt and the same Motion harne
 | Models | [Claude Opus 5.5](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@motion_so](https://x.com/motion_so) |
-| Original post | 7k views · 38 likes · 0 reposts · 15 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 7.1k views · 38 likes · 0 reposts · 16 bookmarks · 6 replies (as of 2026-12-18) |
 
 ## Side-by-side output
 

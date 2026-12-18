@@ -9,7 +9,7 @@ Opus 5.5 and GPT-6.3 Astra helped the author build 57 stud creatures for Roblox:
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@richasassetsHQ](https://x.com/richasassetsHQ) |
-| Original post | 4k views · 67 likes · 2 reposts · 70 bookmarks · 3 replies (as of 2026-12-17) |
+| Original post | 4.1k views · 68 likes · 2 reposts · 72 bookmarks · 3 replies (as of 2026-12-18) |
 
 ## Output
 

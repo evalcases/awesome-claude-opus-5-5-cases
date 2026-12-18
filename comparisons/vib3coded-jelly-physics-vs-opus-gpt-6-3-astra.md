@@ -9,7 +9,7 @@ Same jelly-physics task: GPT-6.3 Astra vs Claude Opus 5.5 on speed and cost.
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 20k views · 132 likes · 17 reposts · 49 bookmarks · 30 replies (as of 2026-12-17) |
+| Original post | 21k views · 132 likes · 17 reposts · 50 bookmarks · 30 replies (as of 2026-12-18) |
 
 ## Side-by-side output
 

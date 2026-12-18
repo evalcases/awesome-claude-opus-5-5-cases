@@ -11,6 +11,12 @@ Michaelzsguo used Claude Opus 5.5: A long form sand animation concept for presen
 | Author | [@Michaelzsguo](https://x.com/Michaelzsguo) |
 | Original post | 79k views · 355 likes · 23 reposts · 368 bookmarks · 17 replies (as of 2026-12-08) |
 
+## Prompt
+
+```text
+Make a 2-minute sand animation that tells the story of 250 years of U.S. history. Keep it lively, engaging, and tasteful. Add appropriate background music and sound design.
+```
+
 ## Output
 
 [![Opus 5.5: One-Prompt Sand Animation — watch on EvalCases](https://files.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312/poster-bacdbe46f9e1.jpg)](https://www.evalcases.com/cases/michaelzsguo-opus-5-5-michaelzsguo-782312)

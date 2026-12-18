@@ -11,6 +11,12 @@ LexnLin used Claude Opus 5.5: A freely navigable browser world focused on origin
 | Author | [@LexnLin](https://x.com/LexnLin) |
 | Original post | 30k views · 619 likes · 40 reposts · 370 bookmarks · 30 replies (as of 2026-12-08) |
 
+## Prompt
+
+```text
+Create a cinematic browser-based 3D world that can be explored freely with a camera, focused on breathtaking landscapes and extraordinary original architecture. Fill the world with huge strange buildings, monumental structures, surreal ruins, cliffs, valleys, forests, water, and unusual ultra-detailed forms that feel mysterious and awe-inspiring. This is not a game and not combat-focused, the goal is pure exploration, atmosphere, composition, and visual discovery. Make the world feel epic, highly detailed, and completely original, with architecture that looks weird, ambitious, and unforgettable.
+```
+
 ## Output
 
 [![Opus 5.5: Monolith Wilds 3D World](../assets/lexnlin-opus-5-5-lexnlin-241739.jpg)](https://www.evalcases.com/cases/lexnlin-opus-5-5-lexnlin-241739)

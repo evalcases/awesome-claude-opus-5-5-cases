@@ -11,6 +11,12 @@ moritzkremb used Claude Opus 5.5: A product launch video concept assembled with 
 | Author | [@moritzkremb](https://x.com/moritzkremb) |
 | Original post | 102k views · 446 likes · 20 reposts · 1k bookmarks · 27 replies (as of 2026-12-08) |
 
+## Prompt
+
+```text
+I want you to create a highly professional SaaS product launch video. Go and find some SaaS, preferably just one that people know, so it's easier to identify with it. Pick that, and then make sure to get actual assets and images and all of that stuff from the internet. Turn it into these typical, very professionally edited, motion-graphics-styled product launch videos that you see people making on Twitter when they launch new SaaS products (which are showing off the features, the benefits, and all of these things).
+```
+
 ## Output
 
 [![Opus 5.5: SaaS Product Launch Video — watch on EvalCases](https://files.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494/poster-17f477c7ee8f.jpg)](https://www.evalcases.com/cases/moritzkremb-opus-5-5-moritzkremb-466494)

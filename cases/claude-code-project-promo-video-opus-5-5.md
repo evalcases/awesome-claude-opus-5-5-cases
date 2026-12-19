@@ -9,7 +9,7 @@ Opus 5.5 ran one prompt on Claude Code's public repo and built a 20-second video
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@claudeskills101](https://x.com/claudeskills101) |
-| Original post | 5.7k views · 27 likes · 2 reposts · 66 bookmarks · 1 replies (as of 2026-12-18) |
+| Original post | 5.9k views · 27 likes · 2 reposts · 65 bookmarks · 1 replies (as of 2026-12-19) |
 
 ## Prompt
 

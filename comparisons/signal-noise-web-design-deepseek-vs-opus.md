@@ -9,7 +9,7 @@ A screen recording comparing four versions of the same SIGNAL / NOISE digital ma
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@borjaperfra](https://x.com/borjaperfra) |
-| Original post | 4.3k views · 67 likes · 4 reposts · 34 bookmarks · 8 replies (as of 2026-12-18) |
+| Original post | 4.4k views · 67 likes · 4 reposts · 34 bookmarks · 8 replies (as of 2026-12-19) |
 
 ## Prompt
 

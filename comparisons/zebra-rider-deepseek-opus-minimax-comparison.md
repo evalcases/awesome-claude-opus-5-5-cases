@@ -9,7 +9,7 @@ A 2x2 comparison of the same animated scene, a rider on a galloping zebra crossi
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Claude Opus 5.5](../README.md) vs [MiniMax M4](https://github.com/evalcases/awesome-minimax-m4-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@jony_palino](https://x.com/jony_palino) |
-| Original post | 31k views · 221 likes · 21 reposts · 39 bookmarks · 24 replies (as of 2026-12-18) |
+| Original post | 32k views · 225 likes · 21 reposts · 39 bookmarks · 24 replies (as of 2026-12-19) |
 
 ## Side-by-side output
 

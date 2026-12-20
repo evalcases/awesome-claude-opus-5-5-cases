@@ -9,7 +9,7 @@ A 20-second Chinese ink-wash dragon animation generated purely in code by Opus 5
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@swordMcCain](https://x.com/swordMcCain) |
-| Original post | 17k views · 51 likes · 0 reposts · 4 bookmarks · 38 replies (as of 2026-12-19) |
+| Original post | 17k views · 53 likes · 0 reposts · 4 bookmarks · 38 replies (as of 2026-12-20) |
 
 ## Output
 

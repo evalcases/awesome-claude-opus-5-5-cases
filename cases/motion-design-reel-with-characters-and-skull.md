@@ -9,7 +9,7 @@ A motion design reel: a cartoon character falls, a round white character face, a
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@fuckscales](https://x.com/fuckscales) |
-| Original post | 4.6k views · 58 likes · 13 reposts · 22 bookmarks · 8 replies (as of 2026-12-20) |
+| Original post | 4.8k views · 59 likes · 14 reposts · 24 bookmarks · 8 replies (as of 2026-12-21) |
 
 ## Output
 

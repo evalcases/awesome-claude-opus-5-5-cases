@@ -9,7 +9,7 @@ A motion graphics video: a toy-like skeleton figure falls over the word "motion"
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@norwell_tw](https://x.com/norwell_tw) |
-| Original post | 20k views · 53 likes · 0 reposts · 190 bookmarks · 8 replies (as of 2026-12-20) |
+| Original post | 20k views · 53 likes · 0 reposts · 190 bookmarks · 8 replies (as of 2026-12-21) |
 
 ## Output
 

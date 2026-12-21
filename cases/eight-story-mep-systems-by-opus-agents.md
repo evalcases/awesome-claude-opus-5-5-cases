@@ -9,7 +9,7 @@ Six Claude Opus 5.5 agents design HVAC, water, sewage, electrical and fire syste
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@BowesChay](https://x.com/BowesChay) |
-| Original post | 56k views · 1.4k likes · 358 reposts · 360 bookmarks · 143 replies (as of 2026-12-20) |
+| Original post | 56k views · 1.4k likes · 358 reposts · 364 bookmarks · 143 replies (as of 2026-12-21) |
 
 ## Output
 

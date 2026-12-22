@@ -9,7 +9,7 @@ Same cat photo and prompt: GPT-6.3 Astra versus Claude Opus 5.5 as stacked 3D bl
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Mr_Salio](https://x.com/Mr_Salio) |
-| Original post | 4.5k views · 55 likes · 3 reposts · 4 bookmarks · 15 replies (as of 2026-12-21) |
+| Original post | 4.5k views · 55 likes · 3 reposts · 4 bookmarks · 15 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

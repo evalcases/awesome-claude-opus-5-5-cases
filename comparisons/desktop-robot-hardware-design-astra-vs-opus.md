@@ -9,7 +9,7 @@ Same prompt given to both models to design a small desktop robot: GPT-6.3 Astra 
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@pronounced_kyle](https://x.com/pronounced_kyle) |
-| Original post | 5.8k views · 84 likes · 2 reposts · 26 bookmarks · 19 replies (as of 2026-12-21) |
+| Original post | 5.9k views · 84 likes · 2 reposts · 26 bookmarks · 19 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

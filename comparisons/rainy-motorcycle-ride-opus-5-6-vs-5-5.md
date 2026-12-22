@@ -9,7 +9,7 @@ A motorcycle ride through a rainy city, built by each model: Claude Opus 5.6 on 
 | Models | [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@pr0mptcat](https://x.com/pr0mptcat) |
-| Original post | 6.5k views · 67 likes · 13 reposts · 24 bookmarks · 16 replies (as of 2026-12-21) |
+| Original post | 7k views · 68 likes · 13 reposts · 24 bookmarks · 16 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

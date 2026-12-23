@@ -9,7 +9,7 @@ Four models given the same single-HTML 3D dragon prompt: Opus 5.6 finished in 5m
 | Models | [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@RetroChainer](https://x.com/RetroChainer) |
-| Original post | 8.3k views · 44 likes · 2 reposts · 18 bookmarks · 6 replies (as of 2026-12-22) |
+| Original post | 8.7k views · 44 likes · 2 reposts · 18 bookmarks · 6 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 

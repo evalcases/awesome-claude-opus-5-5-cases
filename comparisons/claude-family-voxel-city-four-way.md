@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Models | [Claude Haiku 5.5](https://www.evalcases.com/models/claude-haiku-5-5) vs [Claude Sonnet 5.5](https://www.evalcases.com/models/claude-sonnet-5-5) vs [Claude Opus 5.5](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
+| Models | [Claude Haiku 5.5](https://www.evalcases.com/models/claude-haiku-5-5) vs [Claude Sonnet 5.5](https://github.com/evalcases/awesome-claude-sonnet-5-5-cases) vs [Claude Opus 5.5](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Voxel |
 | Author | [@ridark_eth](https://x.com/ridark_eth) |

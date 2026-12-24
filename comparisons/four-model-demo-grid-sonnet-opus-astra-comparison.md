@@ -9,7 +9,7 @@ Various demos run with the same prompt, shown in a 2x2 grid: Claude Sonnet 5.6 t
 | Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [Claude Opus 5.5](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@AI_masaou](https://x.com/AI_masaou) |
-| Original post | 58k views · 136 likes · 8 reposts · 76 bookmarks · 6 replies (as of 2026-12-23) |
+| Original post | 61k views · 148 likes · 8 reposts · 79 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

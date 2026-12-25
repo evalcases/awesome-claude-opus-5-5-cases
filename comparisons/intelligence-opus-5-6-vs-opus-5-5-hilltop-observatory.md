@@ -9,7 +9,7 @@ Side-by-side 3D hilltop observatory comparison: Claude Opus 5.6 produced rolling
 | Models | [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Intelligence_ai](https://x.com/Intelligence_ai) |
-| Original post | 16k views · 180 likes · 14 reposts · 16 bookmarks · 4 replies (as of 2026-12-24) |
+| Original post | 17k views · 181 likes · 14 reposts · 16 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

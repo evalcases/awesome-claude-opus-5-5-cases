@@ -10,7 +10,7 @@ Three-way Three.js animation comparison on the same cheetah-at-full-sprint promp
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | Three.js |
 | Author | [@LatentOperatorX](https://x.com/LatentOperatorX) |
-| Original post | 9.8k views · 31 likes · 1 reposts · 5 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 9.9k views · 31 likes · 1 reposts · 5 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

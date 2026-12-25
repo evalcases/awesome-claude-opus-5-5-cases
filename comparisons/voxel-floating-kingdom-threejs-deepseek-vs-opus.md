@@ -9,7 +9,7 @@ Side-by-side three.js builds of a voxel floating kingdom with sailing ships and 
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@marcthecreatorr](https://x.com/marcthecreatorr) |
-| Original post | 29k views · 394 likes · 15 reposts · 87 bookmarks · 25 replies (as of 2026-12-24) |
+| Original post | 29k views · 392 likes · 15 reposts · 87 bookmarks · 25 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

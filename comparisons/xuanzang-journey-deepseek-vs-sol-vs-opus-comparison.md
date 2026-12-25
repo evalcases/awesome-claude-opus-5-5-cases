@@ -9,7 +9,7 @@ A three-column comparison video tracing Xuanzang's journey from China to India o
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [GPT-6.2 Sol](https://github.com/evalcases/awesome-gpt-6-2-sol-cases) vs [Claude Opus 5.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@vishalsingh2972](https://x.com/vishalsingh2972) |
-| Original post | 6.9k views · 19 likes · 1 reposts · 7 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 6.9k views · 19 likes · 1 reposts · 7 bookmarks · 0 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

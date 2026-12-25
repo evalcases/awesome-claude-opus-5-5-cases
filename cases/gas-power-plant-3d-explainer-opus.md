@@ -9,7 +9,7 @@ A 3D walkthrough of a gas power plant explaining that the same kilogram of natur
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@konstantinsaifo](https://x.com/konstantinsaifo) |
-| Original post | 3.9k views · 49 likes · 13 reposts · 26 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 3.9k views · 49 likes · 13 reposts · 26 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

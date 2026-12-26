@@ -10,7 +10,7 @@ Side-by-side three.js builds of a voxel floating kingdom with sailing ships and 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@marcthecreatorr](https://x.com/marcthecreatorr) |
-| Original post | 29k views · 392 likes · 15 reposts · 87 bookmarks · 25 replies (as of 2026-12-25) |
+| Original post | 29k views · 391 likes · 15 reposts · 87 bookmarks · 25 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 

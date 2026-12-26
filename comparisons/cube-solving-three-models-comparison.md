@@ -9,7 +9,7 @@ Three models solve the same fully scrambled 5x5 cube side by side with no solver
 | Models | [Claude Opus 5.5](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@low_perplexity](https://x.com/low_perplexity) |
-| Original post | 49k views · 305 likes · 19 reposts · 59 bookmarks · 21 replies (as of 2026-12-25) |
+| Original post | 49k views · 305 likes · 19 reposts · 59 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 

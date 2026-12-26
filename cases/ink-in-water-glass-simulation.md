@@ -9,7 +9,7 @@ A simulation of colored ink dropped into a glass of water: blue, red, yellow and
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Aurelien_Gz](https://x.com/Aurelien_Gz) |
-| Original post | 4.7k views · 53 likes · 4 reposts · 27 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 4.7k views · 53 likes · 4 reposts · 27 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 

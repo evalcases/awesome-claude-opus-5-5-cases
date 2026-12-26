@@ -10,7 +10,7 @@ Three stacked Three.js recreations of Times Square after the rain, built only fr
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 18k views · 77 likes · 6 reposts · 36 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 18k views · 77 likes · 6 reposts · 36 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Prompt
 

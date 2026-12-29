@@ -9,7 +9,7 @@ A shooting game titled Soden no Astrea, made by asking Opus 5.5 casually to make
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@z_zabaglione](https://x.com/z_zabaglione) |
-| Original post | 32k views · 583 likes · 134 reposts · 182 bookmarks · 15 replies (as of 2026-12-28) |
+| Original post | 32k views · 584 likes · 134 reposts · 184 bookmarks · 15 replies (as of 2026-12-29) |
 
 ## Output
 

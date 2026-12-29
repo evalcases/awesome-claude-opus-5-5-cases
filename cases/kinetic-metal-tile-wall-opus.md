@@ -9,7 +9,7 @@ A wall installation of 160 metal tiles driven by motors, with a camera that watc
 | Model | [Claude Opus 5.5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@sohailathon](https://x.com/sohailathon) |
-| Original post | 371k views · 5k likes · 158 reposts · 2.9k bookmarks · 308 replies (as of 2026-12-29) |
+| Original post | 563k views · 6.2k likes · 198 reposts · 3.8k bookmarks · 362 replies (as of 2026-12-29) |
 
 ## Output
 
